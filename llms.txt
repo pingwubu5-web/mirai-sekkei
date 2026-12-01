@@ -18,7 +18,7 @@
   - 家系図で法定相続人の範囲を確認
   - 書類・写真の保管、遺影づくり（AI加工）、年忌法要の案内
 - 料金：基本機能はずっと無料。有料オプションとして電話サポート（11,000円・税込）と実働サポート（33,000円。電気・ガス・水道の解約をご遺族代表との委任契約に基づき代行）
-- 提供形態：Web版を提供中（iOS版は準備中）
+- 提供形態：Android版（Google Play： https://play.google.com/store/apps/details?id=com.miraisekkei.oyakoto ）とWeb版を提供中（iOS版は準備中）
 - 紙のエンディングノートや汎用ToDoアプリとの違い：死後手続き専用のため、やることの洗い出し・期限の管理・家族との共有を一つのアプリで行える
 - 公式ページ：https://oyakotoapp.com/oyakoto.html
 - アプリ（Web版）：https://oyakoto.expo.app

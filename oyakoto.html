@@ -39,7 +39,9 @@
   "alternateName": ["死後手続き支援アプリ おやこと", "oyakoto"],
   "applicationSubCategory": "死後手続き・相続タスク管理",
   "applicationCategory": "LifestyleApplication",
-  "operatingSystem": "Web",
+  "operatingSystem": "Android, Web",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.miraisekkei.oyakoto",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.miraisekkei.oyakoto",
   "url": "https://oyakotoapp.com/oyakoto.html",
   "description": "大切な方を亡くされたあとの死後手続き・死後事務委任を、質問に答えるだけで自動整理する支援アプリ。やることリストの共有、電気・ガス・水道解約の委任代行、家系図での法定相続人確認、遺影づくり、遺品整理の相談まで対応。",
   "offers": {
@@ -167,6 +169,14 @@
   .btn-ghost { background: var(--primary-soft); color: var(--accent); }
   .btn-ghost:hover { transform: translateY(-2px); }
   .btn-lg { padding: 19px 36px; font-size: 19px; }
+  .btn-gplay { background: #1f1d1b; color: #fff; }
+  .btn-gplay:hover { transform: translateY(-2px) scale(1.02); background: #000; }
+  .btn-gplay .gp-ico { width: 20px; height: 20px; margin-right: 8px; flex: none; }
+  .btn-gplay .gp-txt { display: inline-flex; flex-direction: column; line-height: 1.15; text-align: left; }
+  .btn-gplay .gp-txt small { font-size: 11px; font-weight: 500; opacity: .85; letter-spacing: .04em; }
+  .release-badge { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 14px; padding: 6px 14px 6px 6px; border-radius: 999px; background: var(--primary-soft); color: var(--accent); font-size: 14px; font-weight: 700; text-decoration: none; }
+  .release-badge b { background: var(--primary); color: #fffaf4; border-radius: 999px; padding: 3px 10px; font-size: 12px; letter-spacing: .06em; }
+  .release-badge:hover { filter: brightness(.97); }
 
   main { position: relative; z-index: 1; }
 
@@ -631,6 +641,7 @@ src="https://www.facebook.com/tr?id=1605385461183093&ev=PageView&noscript=1"
     <div class="hero-grid">
       <div class="hero-text">
         <picture><source srcset="./img/oyakoto/logo-dark.svg" media="(prefers-color-scheme: dark)"><img class="hero-logo" src="./img/oyakoto/logo.svg" alt="おやこと" width="300" height="232"></picture>
+        <a class="release-badge" href="https://play.google.com/store/apps/details?id=com.miraisekkei.oyakoto" target="_blank" rel="noopener" data-cta="release-badge"><b>NEW</b>Android版をGoogle Playで公開しました</a>
         <h1><span class="eyebrow h1-kw">死後手続き・相続タスク管理アプリ「おやこと」</span>
         <span class="h1-catch">「何からすれば」に、<br>そっと寄り添う。</span></h1>
         <p class="lead">
@@ -640,10 +651,10 @@ src="https://www.facebook.com/tr?id=1605385461183093&ev=PageView&noscript=1"
           ご家族どうしでやさしく分担できるアプリです。
         </p>
         <div class="ctas">
+          <a class="btn btn-gplay btn-lg" href="https://play.google.com/store/apps/details?id=com.miraisekkei.oyakoto" target="_blank" rel="noopener" data-cta="hero-gplay"><svg class="gp-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.8v18.4c0 .5.5.8.9.6l16.2-9.2c.4-.3.4-.9 0-1.2L4.9 2.2C4.5 2 4 2.3 4 2.8z" fill="currentColor"/></svg><span class="gp-txt"><small>Android版を</small>Google Playで入手</span></a>
           <a class="btn btn-primary btn-lg" href="https://oyakoto.expo.app" target="_blank" rel="noopener" data-cta="hero">Web版を試してみる</a>
-          <a class="btn btn-ghost btn-lg" href="#features">できることを見る</a>
         </div>
-        <p class="note">Android版は現在Google Playで公開準備中、iOS版も準備中です。Web版はブラウザからすぐにお試しいただけます。</p>
+        <p class="note">Android版はGoogle Playで公開中です（無料）。iOS版は現在準備中です。iPhoneの方は、Web版をブラウザからすぐにお試しいただけます。</p>
       </div>
       <div class="mascot-wrap">
         <span class="stone" style="top:4%; left:8%; background:var(--sage);"></span>
@@ -959,8 +970,9 @@ src="https://www.facebook.com/tr?id=1605385461183093&ev=PageView&noscript=1"
       <circle cx="79" cy="79" r="23" fill="var(--accent)" stroke="var(--primary-soft)" stroke-width="5"/>
     </svg>
     <h2>ひとりで抱え込まなくて、<br>大丈夫です。</h2>
-    <p>まずはWeb版で、やることリストがどんな形になるか試してみてください。</p>
+    <p>Androidの方はGoogle Playから、iPhoneの方はWeb版から、やることリストがどんな形になるか試してみてください。<br><small>（iOS版は現在準備中です）</small></p>
     <div class="ctas">
+      <a class="btn btn-gplay btn-lg" href="https://play.google.com/store/apps/details?id=com.miraisekkei.oyakoto" target="_blank" rel="noopener" data-cta="closing-gplay"><svg class="gp-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.8v18.4c0 .5.5.8.9.6l16.2-9.2c.4-.3.4-.9 0-1.2L4.9 2.2C4.5 2 4 2.3 4 2.8z" fill="currentColor"/></svg><span class="gp-txt"><small>Android版を</small>Google Playで入手</span></a>
       <a class="btn btn-primary btn-lg" href="https://oyakoto.expo.app" target="_blank" rel="noopener" data-cta="closing">Web版を試してみる</a>
     </div>
   </section>
