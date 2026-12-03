@@ -371,6 +371,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .hero .tag{align-self:flex-start;background:var(--sun);color:var(--ink);font-weight:900;font-size:14px;padding:6px 14px;border-radius:4px}
 .hero h1{font-size:clamp(34px,6.2vw,68px);font-weight:900;letter-spacing:.01em;line-height:1.22}
 .hero h1 em{font-style:normal;color:var(--sun)}
+.hero .nb{display:inline-block}
+@media(max-width:480px){.hero .tag{font-size:13px;line-height:1.6}}
 .hero .sub{font-size:clamp(16px,1.8vw,19px);color:var(--on-night);max-width:40em;line-height:1.9}
 .hero .price{display:flex;flex-wrap:wrap;align-items:flex-end;gap:8px 28px}
 .price-main{display:flex;align-items:baseline;gap:6px;font-weight:900}
@@ -775,8 +777,8 @@ table.cmp5{min-width:1000px}
 <section class="hero" id="top">
   <canvas id="waves" aria-hidden="true"></canvas>
   <div class="wrap">
-    <span class="tag">社員30〜70名のスタートアップ・ベンチャー社長へ</span>
-    <h1>社員50人の壁を越える、<br><em>営業組織の再構築</em>とCOO代行。</h1>
+    <span class="tag"><span class="nb">社員30〜70名の</span><span class="nb">スタートアップ・</span><span class="nb">ベンチャー社長へ</span></span>
+    <h1><span class="nb">社員50人の壁を越える、</span><br><em class="nb">営業組織の再構築</em><span class="nb">とCOO代行。</span></h1>
     <p class="sub">営業代行に任せても、社内に売れる仕組みは残りません。スタサポは社長の右腕として、営業組織の立ち上げから自走まで現場で伴走します。CRMの設計、インサイドセールスからフィールドセールスまでの分業、マネージャーへの引き継ぎまで、一緒に実装します。</p>
     <div class="price">
       <div class="price-main"><span class="pre">月額</span><span class="n">45</span><span class="u">万円</span></div>
