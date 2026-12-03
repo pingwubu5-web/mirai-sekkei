@@ -19,213 +19,179 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://oyakotoapp.com/stasupo/ogp.png">
 <script type="application/ld+json">
-[
- {
-  "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "name": "スタサポ（スタートアップ・ベンチャーサポート）",
-  "alternateName": [
-   "スタサポ",
-   "Startup & Venture Support"
-  ],
-  "description": "スタサポ（スタートアップ・ベンチャーサポート）は、ベンチャー・スタートアップの社長の右腕として、経営・営業・組織・業務・新規事業・管理部門の課題を横断で解きほぐし、現場で動く仕組みまで一緒に実装する伴走支援です。COOが担う役割を引き受け、社長の考えを言語化して優先順位を付け、重点領域から手を入れます。AI前提の業務再設計（AX）も標準で含みます。月額45万円（税別）、最短翌月から。事業承継した企業向けの承継プランもあります。",
-  "url": "https://oyakotoapp.com/stasupo/",
-  "email": "info@oyakotoapp.com",
-  "telephone": "+81-70-9187-8116",
-  "address": {
-   "@type": "PostalAddress",
-   "postalCode": "150-0044",
-   "addressRegion": "東京都",
-   "addressLocality": "渋谷区",
-   "streetAddress": "円山町5-5",
-   "addressCountry": "JP"
-  },
-  "areaServed": "JP",
-  "priceRange": "月額45万円（税別）",
-  "parentOrganization": {
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
    "@type": "Organization",
-   "name": "一般社団法人みらい設計"
+   "@id": "https://oyakotoapp.com/#organization",
+   "name": "一般社団法人みらい設計",
+   "url": "https://oyakotoapp.com/",
+   "email": "info@oyakotoapp.com",
+   "telephone": "+81-70-9187-8116",
+   "foundingDate": "2022",
+   "address": {
+    "@type": "PostalAddress",
+    "postalCode": "150-0044",
+    "addressRegion": "東京都",
+    "addressLocality": "渋谷区",
+    "streetAddress": "円山町5-5",
+    "addressCountry": "JP"
+   },
+   "founder": {
+    "@id": "https://oyakotoapp.com/stasupo/#monobe"
+   }
   },
-  "founder": {
+  {
    "@type": "Person",
+   "@id": "https://oyakotoapp.com/stasupo/#monobe",
    "name": "物部 平",
-   "jobTitle": "スタサポ 事業責任者"
+   "jobTitle": "一般社団法人みらい設計 代表理事／スタサポ 事業責任者",
+   "worksFor": {
+    "@id": "https://oyakotoapp.com/#organization"
+   },
+   "hasCredential": {
+    "@type": "EducationalOccupationalCredential",
+    "name": "1級ファイナンシャル・プランニング技能士"
+   },
+   "knowsAbout": [
+    "営業組織構築",
+    "COO支援",
+    "インサイドセールス",
+    "CRM設計",
+    "事業計画・KPI",
+    "財務・資金繰り"
+   ]
   },
-  "knowsAbout": [
-   "COO代行",
-   "50人の壁",
-   "営業組織の再構築",
-   "SFA・CRM定着",
-   "社外COO",
-   "AX（AI前提の業務再設計）",
-   "事業承継後の経営支援",
-   "経営企画",
-   "事業計画・KPI・予実管理",
-   "営業組織構築",
-   "インサイドセールス立ち上げ",
-   "採用・評価制度設計",
-   "組織づくり",
-   "業務設計・マニュアル化",
-   "BPO・外注活用",
-   "新規事業立ち上げ",
-   "管理部門の整備",
-   "スタートアップ支援"
-  ]
- },
- {
-  "@context": "https://schema.org",
-  "@type": "Service",
-  "name": "スタサポ ベンチャー経営の伴走支援（COO機能の外部提供）",
-  "serviceType": "経営伴走支援・COO機能の外部提供・AX（AI前提の業務再設計）・事業承継後の経営支援",
-  "provider": {
-   "@type": "Organization",
-   "name": "スタサポ（スタートアップ・ベンチャーサポート）"
-  },
-  "areaServed": "JP",
-  "offers": [
-   {
+  {
+   "@type": "Service",
+   "@id": "https://oyakotoapp.com/stasupo/#service",
+   "name": "スタサポ（ハンズオン型 営業組織構築・COO支援）",
+   "alternateName": [
+    "スタサポ",
+    "スタートアップ・ベンチャーサポート"
+   ],
+   "serviceType": "営業組織構築・COO支援",
+   "description": "スタサポは、一般社団法人みらい設計が運営する、社員30〜100名規模のスタートアップ向け営業組織構築・COO支援サービスです。テレアポを代わりに行う営業代行ではなく、CRM設計とインサイドセールスからフィールドセールスまでの分業体制づくりまで現場に入り、売上だけでなく利益と仕組みを社内に残します。",
+   "url": "https://oyakotoapp.com/stasupo/",
+   "provider": {
+    "@id": "https://oyakotoapp.com/#organization"
+   },
+   "areaServed": {
+    "@type": "Country",
+    "name": "JP"
+   },
+   "audience": {
+    "@type": "BusinessAudience",
+    "audienceType": "スタートアップ・ベンチャー・中小企業の経営者",
+    "numberOfEmployees": {
+     "@type": "QuantitativeValue",
+     "minValue": 30,
+     "maxValue": 100
+    }
+   },
+   "offers": {
     "@type": "Offer",
-    "name": "スタサポ",
     "price": "450000",
     "priceCurrency": "JPY",
-    "description": "月額・税別・3か月ごとの更新。初回商談から7日以内の申込で初回3か月は月30万円"
-   },
-   {
-    "@type": "Offer",
-    "name": "承継プラン",
-    "price": "800000",
-    "priceCurrency": "JPY",
-    "description": "月額・税別・3か月ごとの更新。別途、営業利益の増加分の20%を成果報酬（上限は年間で月額の12か月分）"
+    "priceSpecification": {
+     "@type": "UnitPriceSpecification",
+     "price": "450000",
+     "priceCurrency": "JPY",
+     "unitText": "月",
+     "valueAddedTaxIncluded": false
+    },
+    "description": "月額・税別・3か月ごとの更新、初期費用なし。初回商談から7日以内のお申し込みで初回3か月は月額30万円（税別）。"
    }
-  ]
- },
- {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-   {
-    "@type": "Question",
-    "name": "スタサポはどんなサービスですか？",
-    "acceptedAnswer": {
-     "@type": "Answer",
-     "text": "ベンチャー・スタートアップの社長の右腕としてCOOが担う役割を引き受け、成長を止めている課題を横断で解きほぐし、現場で動く仕組みまで一緒に実装する伴走支援です。対象は営業だけでなく、経営企画、組織・人事、業務・オペレーション、新規事業、管理部門まで。社長の考えを言葉にし、優先順位を付けて重点領域から手を入れます。"
-    }
-   },
-   {
-    "@type": "Question",
-    "name": "営業以外の相談もできますか？",
-    "acceptedAnswer": {
-     "@type": "Answer",
-     "text": "できます。営業はスタサポが扱う7つの領域のひとつです。事業計画やKPI・予実の管理、組織図や役割、採用・評価制度、業務フローやマニュアル、外注の切り出し、新規事業の立ち上げ、管理部門の整備、AIを前提にした業務の見直しなど、社長が一人で抱えている課題を横断して扱います。"
-    }
-   },
-   {
-    "@type": "Question",
-    "name": "全部の領域を一度に進めるのですか？",
-    "acceptedAnswer": {
-     "@type": "Answer",
-     "text": "いいえ。初月に数字・業務・体制を棚卸しして、いま成長を止めている箇所に優先順位を付けます。そのうえで、効果の大きい重点領域から順番に手を入れます。進めながら、3か月ごとに次の重点領域を見直します。"
-    }
-   },
-   {
-    "@type": "Question",
-    "name": "コンサルティングや代行サービスとは何が違いますか？",
-    "acceptedAnswer": {
-     "@type": "Answer",
-     "text": "分析や提案書を渡して終わるのでも、作業を代わりにやるのでもありません。社内に仕組みが残り、最終的に社内の責任者に引き継げる状態をつくることがゴールです。"
-    }
-   },
-   {
-    "@type": "Question",
-    "name": "料金はいくらですか？",
-    "acceptedAnswer": {
-     "@type": "Answer",
-     "text": "月額45万円（税別）の1本です。初回商談から7日以内にお申し込みいただくと、初回3か月は月額30万円です。契約は3か月ごとの更新で、初期費用はかかりません。営業代行（1アポ35,000円〜）と商談の実施（1回5,000円）は別料金です。"
-    }
-   },
-   {
-    "@type": "Question",
-    "name": "AIの導入（AX）も支援してもらえますか？",
-    "acceptedAnswer": {
-     "@type": "Answer",
-     "text": "はい。月額料金に含まれています。ツールの選定や導入だけで終わるのではなく、業務の棚卸しから始めて、AIに任せる部分と人が担う部分を切り分け、業務フローを組み直します。現場で使われ続けるところまで伴走するのがスタサポのAXです。"
-    }
-   },
-   {
-    "@type": "Question",
-    "name": "事業承継した会社も対象ですか？",
-    "acceptedAnswer": {
-     "@type": "Answer",
-     "text": "はい。親族内・社内で事業を継いだ会社向けに、承継プラン（月額80万円＋成果報酬）を用意しています。後継者の右腕として経営と現場の立て直しに入り、営業利益が伸びた分の20%を成果報酬としていただきます。"
-    }
-   },
-   {
-    "@type": "Question",
-    "name": "対応できないことはありますか？",
-    "acceptedAnswer": {
-     "@type": "Answer",
-     "text": "労務、リーガルチェックなど士業の領域は、法令上の制限によりお受けできません。必要な場合は専門家と連携して進めます。"
-    }
-   },
-   {
-    "@type": "Question",
-    "name": "どんな会社が対象ですか？",
-    "acceptedAnswer": {
-     "@type": "Answer",
-     "text": "社員30〜70名前後（50人の壁に差しかかった段階）のベンチャー・スタートアップが中心で、100名程度まで対応します。フェーズとしては、プロダクトが売れ始め、営業や人員が増えたものの、社長やトップセールスに業務が集中している段階の会社に最も効果が出やすいサービスです。"
-    }
-   },
-   {
-    "@type": "Question",
-    "name": "COO・事業責任者を採用するのと比べてどうですか？",
-    "acceptedAnswer": {
-     "@type": "Answer",
-     "text": "年収800万円の人材を採用すると、月約77万円に加えて紹介手数料が約280万円かかり、初年度は約1,204万円になります（試算）。スタサポは月額45万円（早期のお申し込みなら初回3か月は月30万円）で、最短で翌月から始められます。採用が決まるまでのつなぎや、入社する方が成果を出しやすい土台づくりにも使えます。"
-    }
-   },
-   {
-    "@type": "Question",
-    "name": "「50人の壁」の営業組織づくりでは、具体的に何をしてもらえますか？",
-    "acceptedAnswer": {
-     "@type": "Answer",
-     "text": "トップセールスの商談を分解して型にし、IS（インサイドセールス）・FS（フィールドセールス）・CS（カスタマーサクセス）の分業を設計します。あわせてHubSpotなどのCRMを週次の営業会議で使う形で定着させ、マネージャーが見る数字と会議体、任せる範囲を決めて、社長が現場から抜けられる状態をつくります。"
-    }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "スタサポは営業代行と何が違いますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "営業代行は「アポや商談を代わりに取る」サービスで、スタサポは「自社で売れ続ける営業組織をつくる」サービスです。スタサポは社長の右腕として現場に入り、KPI設計、インサイドセールスとフィールドセールスの分業、CRMの定着までを実装し、最終的に社内の責任者へ引き継ぎます。"
+     }
     },
-   {
-    "@type": "Question",
-    "name": "年収1,000万円を超えるCOOを採用する場合と比べて、費用対効果はどう違いますか？",
-    "acceptedAnswer": {
-     "@type": "Answer",
-     "text": "年収1,200万円のCOOを採用すると、社会保険料の会社負担と紹介手数料を含めて初年度は約1,800万円になります（試算）。スタサポは年540万円（月額45万円・税別）で、採用コストの3分の1以下です。さらに、最短で翌月から始められ、3か月ごとに見直せるため、採用のミスマッチで半年分の人件費と紹介手数料を失うリスクもありません。"
-    }
+    {
+     "@type": "Question",
+     "name": "営業代行に頼んでも成果が出ないのはなぜですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "多くの場合、原因は代行会社ではなく「売れる型」が社内で言葉になっていないことにあります。誰に・何を・なぜ今売るのかが決まっていないと、アポは取れても受注につながらず、ノウハウも社内に残りません。スタサポは型づくりから始め、営業代行はその後に使う位置づけで設計します。"
+     }
     },
-   {
-    "@type": "Question",
-    "name": "いきなり大きな契約ではなく、業務委託で小さく始めることはできますか？",
-    "acceptedAnswer": {
-     "@type": "Answer",
-     "text": "できます。スタサポは雇用ではなく業務委託契約で、3か月ごとの更新です。初期費用はかからず、初回商談から7日以内のお申し込みなら初回3か月は月額30万円（税別）で始められます。最初の3か月で効果を確かめてから、継続するかを判断していただけます。"
-    }
+    {
+     "@type": "Question",
+     "name": "社長が営業から抜けるには、何から始めればいいですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "最初にやるのは、社長の商談を分解して「勝ちパターン」と「追わない案件の基準」を言葉にすることです。そのうえでKPIに分解し、型にしやすい部分から分業し、マネージャーに見る数字と会議の進め方を渡すと、社長の時間を少しずつ経営に戻せます。"
+     }
     },
-   {
-    "@type": "Question",
-    "name": "支援はオンラインですか？",
-    "acceptedAnswer": {
-     "@type": "Answer",
-     "text": "オンライン中心で、必要に応じて訪問します。時間単位の契約ではないため、決まった稼働時間はありません。日々のやり取りはSlackで行い、対応は平日（土日祝日・年末年始を除く）です。全国の企業に対応できます。"
+    {
+     "@type": "Question",
+     "name": "営業マネージャーが採用できない場合はどうすればいいですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "採用を待たずに、外部のプロがマネージャーの役割を一時的に担い、その間に仕組みをつくるのが現実的です。仕組みができてから採用すると、着任した人が初日から何を見て何を決めればよいか分かるため、ミスマッチを大きく減らせます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "COOを採用するのと外部に任せるのでは、費用はどう違いますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "年収1,200万円のCOOを採用すると、社会保険料と紹介手数料を含めて初年度は約1,800万円かかります（試算）。スタサポは月額45万円（税別）で年540万円、最短で翌月から始められ、3か月ごとに見直せます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "対象となる会社の規模やフェーズは？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "社員30〜100名のスタートアップ・ベンチャー・中小企業が対象で、中心は30〜70名の「50人の壁」に差しかかった会社です。プロダクトが売れ始め、人は増えたのに、営業が社長やトップセールスに依存している段階で最も効果が出ます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "料金はいくらですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "月額45万円（税別）の1プランです。契約は3か月ごとの更新で初期費用はかからず、初回商談から7日以内のお申し込みなら初回3か月は月額30万円（税別）です。営業代行（1アポ35,000円〜）は別料金のオプションです。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "どのくらいの期間で成果が出ますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "最初の1か月で数字・業務・体制を棚卸しして優先順位を決め、2か月目から仕組みを現場に入れていきます。3か月ごとに成果と次の重点領域を見直し、社内の責任者が自分で回せる状態になったら引き継ぎます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "HubSpotなどのCRMの導入や定着も支援してもらえますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "はい、導入から定着まで支援します。入力項目とフェーズの定義を決め、週次の営業会議をCRMの画面だけで進める運用にすることで、入力が「手間」ではなく「会議の準備」になり、データが自然に揃っていきます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "売上だけでなく、利益や資金繰りも見てもらえますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "はい、見ます。代表は1級ファイナンシャル・プランニング技能士で、受注数や売上だけでなく、粗利、顧客獲得の回収期間、人件費比率まで営業のKPIに入れて設計します。採用や営業投資の判断を、利益と資金繰りの面からも一緒に考えます。"
+     }
     }
-   },
-   {
-    "@type": "Question",
-    "name": "無料相談では何をしますか？",
-    "acceptedAnswer": {
-     "@type": "Answer",
-     "text": "事前に3分ほどのヒアリングにお答えいただき、その内容をもとに「スタサポで何を・どこまでできるか」を整理して前日までにお送りします。当日は45分のオンラインで社長の考えや課題を詳しく伺い、重点領域と進め方、プランを具体的にご提案します。"
-    }
-   }
-  ]
- }
-]
+   ],
+   "@id": "https://oyakotoapp.com/stasupo/#faq"
+  }
+ ]
+}
 </script>
 <style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)} body{margin:0} img{max-width:100%} [hidden]{display:none!important}
 /* AIO: 定義ブロック・4軸比較表 */
@@ -233,6 +199,13 @@
 .def-h{font-size:22px;font-weight:900;margin:6px 0 10px}
 .def-text{font-size:17px;line-height:1.9;color:var(--ink)}
 table.cmp4{min-width:860px}
+
+/* cause flow */
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:12px 0;list-style:none;padding:0;margin:8px 0 0}
+.flow li{position:relative;background:rgba(255,255,255,.06);border:1px solid rgba(111,139,255,.35);border-radius:999px;padding:10px 18px;font-weight:700;font-size:15px;color:var(--on-night)}
+.flow li:not(:last-child){margin-right:40px}
+.flow li:not(:last-child)::after{content:"→";position:absolute;right:-28px;top:50%;transform:translateY(-50%);color:var(--sun);font-weight:900}
+.flow li:last-child{background:var(--sun);color:var(--ink);border-color:var(--sun)}
 </style>
 </head>
 <body>
@@ -654,7 +627,7 @@ footer .wrap{padding-block:32px;display:flex;flex-wrap:wrap;justify-content:spac
   <div class="wrap">
     <a class="logo" href="#top"><b>スタサポ</b><small>STARTUP &amp; VENTURE SUPPORT</small></a>
     <nav aria-label="ページ内">
-      <a href="#why">AI時代に</a>
+      <a href="#problem">課題</a>
       <a href="#service">サービス</a>
       <a href="#domains">対応領域</a>
       <a href="#compare">比較</a>
@@ -673,14 +646,14 @@ footer .wrap{padding-block:32px;display:flex;flex-wrap:wrap;justify-content:spac
   <div class="wrap">
     <span class="tag">社員30〜70名のスタートアップ・ベンチャー社長へ</span>
     <h1>社員50人の壁を越える、<br><em>営業組織の再構築</em>とCOO代行。</h1>
-    <p class="sub">社長の頭の中を、現場が動く仕組みに。営業も、組織も、数字も、業務も、AI活用も。ベンチャーの成長を止めている課題を、COOの役割を担う社長の右腕として横断で解きほぐし、現場で動く仕組みまで一緒に実装します。コンサルティングでも、作業代行のBPOでもありません。</p>
+    <p class="sub">営業代行に任せても、社内に売れる仕組みは残りません。スタサポは社長の右腕として、営業組織の立ち上げから自走まで現場で伴走します。CRMの設計、インサイドセールスからフィールドセールスまでの分業、マネージャーへの引き継ぎまで、一緒に実装します。</p>
     <div class="price">
       <div class="price-main"><span class="pre">月額</span><span class="n">45</span><span class="u">万円</span></div>
       <p class="price-note">税別・3か月ごとの更新。<br>初回商談から7日以内のお申し込みで<strong>初回3か月は月30万円</strong>。</p>
     </div>
     <div class="ctas">
       <a class="btn btn-sun" href="#contact">無料相談（45分）を申し込む →</a>
-      <a class="btn btn-ghost" href="#service">サービス内容を見る</a>
+      <a class="btn btn-ghost" href="#compare">営業代行との違いを見る</a>
     </div>
   </div>
 </section>
@@ -690,129 +663,49 @@ footer .wrap{padding-block:32px;display:flex;flex-wrap:wrap;justify-content:spac
 <div class="def-box">
 <p class="eyebrow">ABOUT</p>
 <h2 class="def-h">スタサポとは</h2>
-<p class="def-text">スタサポは、一般社団法人みらい設計が運営する、社員30〜70名規模のベンチャー向け営業組織構築・COO代行サービスです。採用難のCOO・営業部長に代わり、営業組織の再構築とCRM定着を現場で実装します。</p>
+<p class="def-text">スタサポは、一般社団法人みらい設計が運営する、社員30〜70名を中心としたベンチャー向けの営業組織構築・COO支援サービスです。テレアポを代わりに行う営業代行ではなく、CRM設計とインサイドセールスからフィールドセールスまでの分業体制づくりまで現場に入り、売上だけでなく利益と仕組みを社内に残します。</p>
 </div>
 </div>
-</section>
-
-<section class="band night2" id="why">
-  <div class="wrap">
-    <div class="sec-head">
-      <p class="eyebrow">WHY NOW</p>
-      <h2 class="h2">分析も資料づくりも定型業務も、<br><span class="hl">AIがこなす時代</span>になりました。</h2>
-      <p class="lead">だからこそ、高いお金を払う価値があるのは、AIには代われない部分だけです。スタサポは、その部分に絞って伴走します。</p>
-    </div>
-    <div class="versus">
-      <div class="vs">
-        <p class="k">高額なコンサルティング</p>
-        <h3>分析と提案書を納品</h3>
-        <p>市場分析、課題の整理、施策の提案。きれいな資料が届いても、現場で動かすのは自社です。</p>
-        <p class="ai">→ 分析と資料は、AIでかなり代わりが利く</p>
-      </div>
-      <div class="vs">
-        <p class="k">BPO・作業代行</p>
-        <h3>決まった作業を外に出す</h3>
-        <p>入力、集計、リスト作成。作業は進んでも、社内に仕組みとノウハウが残りません。</p>
-        <p class="ai">→ 定型の作業は、AIと外注で十分に回る</p>
-      </div>
-      <div class="vs us">
-        <p class="k">スタサポ</p>
-        <h3>想いを言葉にし、現場で動く形に</h3>
-        <p>社長の頭の中にある課題と想いを聞き取って言語化し、マネージャーの役割と、日々の手順・数字の追い方まで落とし込みます。</p>
-        <p class="ai">→ 人と組織に入り込む、この部分はAIにはできない</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="band white" id="position">
-  <div class="wrap">
-    <div class="sec-head">
-      <p class="eyebrow">POSITION</p>
-      <h2 class="h2">考えるだけでも、作業だけでもない。<br><span class="hl">課題整理から実働・引き継ぎまで</span>一気通貫で。</h2>
-      <p class="lead">コンサルティングは「考える」ところまで、BPOは決められた「作業」だけ。スタサポは、社長の考えを言葉にするところから、現場に入って動かし、社内に引き継ぐところまでを担います。</p>
-    </div>
-    <div class="pos">
-      <div class="pos-grid" role="table" aria-label="コンサルティング・BPO・スタサポの対応範囲の比較">
-        <div role="row" style="display:contents">
-          <span></span>
-          <p class="pos-h" role="columnheader"><b>①</b>課題の整理・言語化</p>
-          <p class="pos-h" role="columnheader"><b>②</b>戦略・設計</p>
-          <p class="pos-h" role="columnheader"><b>③</b>現場への導入</p>
-          <p class="pos-h" role="columnheader"><b>④</b>運用・実働</p>
-          <p class="pos-h" role="columnheader"><b>⑤</b>社内への引き継ぎ</p>
-        </div>
-        <div role="row" style="display:contents">
-          <p class="pos-name" role="rowheader">コンサルティング<small>考える・提案する</small></p>
-          <div class="pos-bar c" style="grid-column:span 2"><span>分析と提案書を納品</span></div>
-          <div class="pos-gap" style="grid-column:span 3">実行は自社で</div>
-        </div>
-        <div role="row" style="display:contents">
-          <p class="pos-name" role="rowheader">BPO・代行<small>決められた作業</small></p>
-          <div class="pos-gap" style="grid-column:span 3">何をやるかは自社で</div>
-          <div class="pos-bar b"><span>作業代行</span></div>
-          <div class="pos-gap">残らない</div>
-        </div>
-        <div role="row" style="display:contents">
-          <p class="pos-name" role="rowheader" style="color:var(--blue)">スタサポ<small>COOの役割を担う右腕</small></p>
-          <div class="pos-bar us" style="grid-column:span 5"><span>言語化から設計、<em>現場での実働</em>、社内への引き継ぎまで一気通貫</span></div>
-        </div>
-      </div>
-      <p class="pos-legend"><span><b>①</b>課題の整理・言語化</span><span><b>②</b>戦略・設計</span><span><b>③</b>現場への導入</span><span><b>④</b>運用・実働</span><span><b>⑤</b>社内への引き継ぎ</span></p>
-      <div class="pos-wrap">
-        <table class="pos-tbl">
-          <thead><tr><th></th><th>コンサルティング</th><th>BPO・代行</th><th class="us">スタサポ</th></tr></thead>
-          <tbody>
-            <tr><th>扱う範囲</th><td data-l="コンサル">依頼したテーマ（営業戦略など）</td><td data-l="BPO・代行">切り出した作業だけ</td><td class="us" data-l="スタサポ">経営企画・営業・組織・業務・新規事業・管理部門を横断</td></tr>
-            <tr><th>関わり方</th><td data-l="コンサル">外から分析・助言する</td><td data-l="BPO・代行">指示どおりに作業する</td><td class="us" data-l="スタサポ">社内メンバーに近い立場で、一緒に考えて一緒に動く</td></tr>
-            <tr><th>終わったあとに残るもの</th><td data-l="コンサル">提案書・戦略資料</td><td data-l="BPO・代行">作業の結果（ノウハウは外に残る）</td><td class="us" data-l="スタサポ">社内で回る仕組みと、それを回せる人</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-  </div>
 </section>
 
 <section class="band paper" id="problem">
   <div class="wrap">
     <div class="sec-head">
       <p class="eyebrow">PROBLEM</p>
-      <h2 class="h2">社長がすべてを抱えている。<br><span class="hl">仕組み</span>がないから、会社が社長より大きくならない。</h2>
+      <h2 class="h2">その営業の悩み、<span class="hl">人を増やしても外注しても</span>解決しない理由があります。</h2>
+      <p class="lead">社員が30〜70名に増えると、創業期のやり方が通用しなくなります。いわゆる「50人の壁」です。次のどれかに当てはまるなら、営業組織を組み直すタイミングです。</p>
     </div>
     <div class="probs">
-      <div class="prob"><span class="chk">✓</span><div><h3>社長しか売れない</h3><p>受注の大半を代表が持ち、商談に出ないと売上が止まる。</p></div></div>
-      <div class="prob"><span class="chk">✓</span><div><h3>人が増えても任せられない</h3><p>採用しても育たず、役割も基準もあいまいで、結局社長に戻ってくる。</p></div></div>
-      <div class="prob"><span class="chk">✓</span><div><h3>数字が見えない</h3><p>計画と実績のずれが分からず、打ち手が勘と経験頼みになっている。</p></div></div>
-      <div class="prob"><span class="chk">✓</span><div><h3>業務が回らない</h3><p>やり方が人に依存し、ミスや抜けが出る。何を外に出せるかも整理できていない。</p></div></div>
-      <div class="prob"><span class="chk">✓</span><div><h3>新しいことに手が回らない</h3><p>新規事業や次の打ち手を考えたいのに、目の前の対応で一日が終わる。</p></div></div>
-      <div class="prob"><span class="chk">✓</span><div><h3>管理まわりが追いつかない</h3><p>契約・請求・入金やお金の流れの管理が、事業の成長に追いついていない。</p></div></div>
+      <div class="prob"><span class="chk">✓</span><div><h3>営業代行に頼んだが、アポは来ても受注と仕組みが残らない</h3><p>売れる型が社内で言葉になっていないまま外に出すと、成果もノウハウも社外に残ります。</p></div></div>
+      <div class="prob"><span class="chk">✓</span><div><h3>社長が商談に出ないと、売上が止まる</h3><p>受注の大半を社長が持ち、営業の最前線から抜けられない。</p></div></div>
+      <div class="prob"><span class="chk">✓</span><div><h3>営業マネージャーが採用できない、昇格させても機能しない</h3><p>優秀なプレイヤーを上げたが、自分で売りに行ってしまい、メンバーが育たない。</p></div></div>
+      <div class="prob"><span class="chk">✓</span><div><h3>新人が売れるまで半年以上かかる</h3><p>営業資料やトークが個人任せで、教える内容が人によって違う。</p></div></div>
+      <div class="prob"><span class="chk">✓</span><div><h3>数字が見えず、打ち手が勘頼みになっている</h3><p>どの案件がどこで止まっているか分からず、社長が報告を待たないと状況が見えない。</p></div></div>
+      <div class="prob"><span class="chk">✓</span><div><h3>売上は伸びたのに、利益と現金が残らない</h3><p>粗利や回収期間を見ないまま人と販促を増やし、忙しいのに手元にお金が残らない。</p></div></div>
     </div>
+    <p class="lead" style="margin-top:24px"><a href="./column/50-wall-sales/" class="hl" style="font-weight:700">50人の壁を突破する営業組織再設計の進め方 →</a></p>
   </div>
 </section>
 
-<style>#wall50 .prob{background:var(--paper)}#wall50 .probs{grid-template-columns:repeat(3,minmax(0,1fr))}@media (max-width:860px){#wall50 .probs{grid-template-columns:minmax(0,1fr)}}</style>
-<section class="band white" id="wall50">
-<div class="wrap">
-<div class="sec-head">
-<p class="eyebrow">CHECKLIST</p>
-<h2 class="h2">社員50人規模の社長が直面する、<br><span class="hl">3つの壁</span>。ひとつでも当てはまりませんか？</h2>
-<p class="lead">社員が30〜70名に増えると、創業期のやり方が通用しなくなります。いわゆる「50人の壁」です。次のどれかに当てはまるなら、営業組織を組み直すタイミングです。</p>
-</div>
-<div class="probs">
-<div class="prob"><span class="chk">✓</span><div><h3>社員が30〜50名を超え、社長の目が現場の隅々まで届かなくなってきた</h3><p>どの案件がどこで止まっているのか、社長が把握できない。報告を待たないと状況が分からない。</p></div></div>
-<div class="prob"><span class="chk">✓</span><div><h3>優秀なプレイヤーをマネージャーに昇格させたが、マネジメントが機能していない</h3><p>自分で売りに行ってしまい、メンバーが育たない。何を見て何を決めればよいかが渡されていない。</p></div></div>
-<div class="prob"><span class="chk">✓</span><div><h3>営業資料やトークが個人任せで、新人が入っても立ち上がりに半年以上かかる</h3><p>教える内容が人によって違い、採用しても戦力になるまでに時間がかかる。</p></div></div>
-</div>
-<p class="lead" style="margin-top:28px">スタサポは、IS/FS/CSの分業設計、CRMの定着、マネージャーへの権限移譲まで、COO・営業部長の役割を担って現場で実装します。<a href="./column/50-wall-sales/" class="hl" style="font-weight:700">50人の壁を突破する営業組織再設計の進め方 →</a></p>
-</div>
+<section class="band night2" id="cause">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">CAUSE</p>
+      <h2 class="h2">原因は「人」ではなく、<span class="hl">社長の頭の中の判断</span>が仕組みになっていないこと。</h2>
+      <p class="lead">創業期の営業は、社長の「誰に・何を・なぜ今」という判断と熱量で成り立っています。その判断が言葉や数字になっていないため、人を採っても外注しても再現できません。スタサポは、この判断を順番に仕組みへ置き換えます。</p>
+    </div>
+    <ol class="flow" aria-label="社長の判断を仕組みに置き換える順番">
+      <li>社長の暗黙知</li><li>言語化</li><li>KPI設計</li><li>IS/FS/CSの分業</li><li>CRMで見える化</li><li>マネージャーへ引き継ぎ</li>
+    </ol>
+  </div>
 </section>
 
 <section class="band white" id="service">
   <div class="wrap">
     <div class="sec-head">
       <p class="eyebrow">SERVICE</p>
-      <h2 class="h2">経営の言葉を、<span class="hl">現場の手順</span>まで翻訳する。</h2>
-      <p class="lead">スタサポの仕事は、経営・マネージャー・オペレーションの3つの階層をつなぐことです。上で決めたことが、下で毎日実行される状態をつくります。</p>
+      <h2 class="h2">営業代行ではなく、<span class="hl">営業組織をつくる</span>COO支援です。</h2>
+      <p class="lead">経営の言葉を、現場の手順まで翻訳する。スタサポの仕事は、経営・マネージャー・オペレーションの3つの階層をつなぐことです。上で決めたことが、下で毎日実行される状態をつくります。</p>
     </div>
     <div class="ladder">
       <div class="rung">
@@ -868,11 +761,11 @@ footer .wrap{padding-block:32px;display:flex;flex-wrap:wrap;justify-content:spac
   </div>
 </section>
 
-<section class="band paper" style="padding-top:0">
+<section class="band paper" id="steps" style="padding-top:0">
   <div class="wrap">
     <div class="sec-head">
       <p class="eyebrow">STEP</p>
-      <h2 class="h2">言語化から引き継ぎまでの進め方</h2>
+      <h2 class="h2">営業組織の立ち上げから自走まで、3ステップで進めます。</h2>
     </div>
     <div class="steps">
       <div class="step"><p class="no">STEP 1</p><p class="when">1か月目</p><h3>言語化・棚卸し</h3><p>社長の考えを言葉にし、数字・業務・体制を棚卸しして、成長を止めている箇所と優先順位をレポートにします。</p></div>
@@ -886,7 +779,7 @@ footer .wrap{padding-block:32px;display:flex;flex-wrap:wrap;justify-content:spac
   <div class="wrap">
     <div class="sec-head">
       <p class="eyebrow">VS HIRING</p>
-      <h2 class="h2">COO・事業責任者を1人雇うより、<span class="hl">安く・早く</span>始められる。</h2>
+      <h2 class="h2">COO・営業部長を採用するより、外部に任せる方が<span class="hl">安く・早く</span>始められる。</h2>
     </div>
     <div class="hire">
       <div class="gap-num">
@@ -916,18 +809,23 @@ footer .wrap{padding-block:32px;display:flex;flex-wrap:wrap;justify-content:spac
 <div class="wrap">
 <div class="sec-head">
 <p class="eyebrow">COMPARISON</p>
-<h2 class="h2">常勤COO採用・経営コンサル・営業代行と、<span class="hl">スタサポの違い</span></h2>
-<p class="lead">スタサポは、常勤COOの採用より費用を抑えながら、コンサルや営業代行と違って社内に仕組みを残すことを目的にした伴走支援です。</p>
+<h2 class="h2">テレアポ・営業代行、戦略コンサル、<span class="hl">スタサポの違い</span></h2>
+<p class="lead">営業代行は「アポを代わりに取る」、戦略コンサルは「戦略を提案する」、スタサポは「自社で売れる営業組織をつくる」サービスです。</p>
 </div>
 <div class="tbl-wrap">
 <table class="cmp cmp4">
-<caption class="fine" style="caption-side:bottom;text-align:left">金額は税別の目安です。常勤COO採用は社会保険料の会社負担約15%、紹介手数料35%で試算しています。</caption>
-<thead><tr><th></th><th>常勤COO採用</th><th>一般的な経営コンサル</th><th>営業代行</th><th class="us">スタサポ</th></tr></thead>
+<caption class="fine" style="caption-side:bottom;text-align:left">テレアポ・営業代行、戦略コンサル、スタサポ（ハンズオン型 営業組織構築・COO支援）の比較。費用は税別の目安で、営業代行は成果報酬型の一般的な相場です。</caption>
+<thead>
+<tr><th scope="col">比較項目</th><th scope="col">一般的なテレアポ・営業代行</th><th scope="col">戦略コンサル</th><th scope="col" class="us">スタサポ</th></tr>
+</thead>
 <tbody>
-<tr><th>費用</th><td>初年度 約1,500万〜1,800万円<br>（年収1,000万〜1,200万円・紹介手数料込みの試算）</td><td>案件・期間ごとの見積もり<br>（プロジェクト単位が多い）</td><td>成果報酬型（1アポ単価）や月額固定型など</td><td class="us">月額45万円（税別）<br>初回商談から7日以内の申込で初回3か月は月30万円</td></tr>
-<tr><th>関与度</th><td>社内に常勤し、全面的に関わる</td><td>分析・提案が中心で、実行は自社</td><td>架電・商談など、決められた作業を代行</td><td class="us">社長の右腕として現場に入り、設計から実装・運用まで担う</td></tr>
-<tr><th>仕組み化の定着</th><td>本人次第。退職するとノウハウも抜けやすい</td><td>提案書は残るが、現場への定着は自社次第</td><td>成果は出ても、ノウハウは社外に残りやすい</td><td class="us">社内で回る仕組みをつくり、社内の責任者に引き継ぐ</td></tr>
-<tr><th>対象規模</th><td>採用コストを負担できる規模の会社</td><td>テーマや予算に応じて幅広い</td><td>規模を問わず、アポや商談を増やしたい会社</td><td class="us">社員30〜70名前後のベンチャー・スタートアップ（100名程度まで）</td></tr>
+<tr><th scope="row">目的</th><td>目先のアポ・商談を増やす</td><td>戦略と施策を提案する</td><td class="us">自社で売れ続ける営業組織をつくる</td></tr>
+<tr><th scope="row">やること</th><td>架電・商談設定などの作業代行</td><td>市場分析・戦略立案・提案書作成</td><td class="us">営業戦略・KPI設計、IS/FS/CSの分業、CRM設計と定着、採用・育成まで現場で実装</td></tr>
+<tr><th scope="row">関与の深さ</th><td>決められた作業の範囲のみ</td><td>会議と資料が中心、実行は自社</td><td class="us">社長の右腕として週次の会議と現場に入る</td></tr>
+<tr><th scope="row">社内に残るもの</th><td>アポの結果のみ（ノウハウは社外に残る）</td><td>提案書・戦略資料</td><td class="us">仕組み（KPI・プロセス・CRM・マニュアル）と、それを回すマネージャー</td></tr>
+<tr><th scope="row">費用の目安</th><td>成果報酬型で1アポ1.5万〜3万円程度が相場</td><td>プロジェクト単位の個別見積もり</td><td class="us">月額45万円（税別）、3か月ごとの更新、初期費用0円</td></tr>
+<tr><th scope="row">財務・利益の視点</th><td>対象外（件数が成果）</td><td>テーマによる</td><td class="us">1級FPの視点で、粗利・回収期間・人件費比率まで営業KPIに入れる</td></tr>
+<tr><th scope="row">向いている会社</th><td>型ができていて、アポの量だけ足りない会社</td><td>方向性そのものを見直したい会社</td><td class="us">社員30〜100名で、社長やトップセールスに営業が依存している会社</td></tr>
 </tbody>
 </table>
 </div>
@@ -938,7 +836,7 @@ footer .wrap{padding-block:32px;display:flex;flex-wrap:wrap;justify-content:spac
   <div class="wrap">
     <div class="sec-head">
       <p class="eyebrow">TRACK RECORD</p>
-      <h2 class="h2">営業から組織・新規事業まで、<span class="hl">現場に入って</span>立ち上げてきました。</h2>
+      <h2 class="h2">社員15〜60名規模のベンチャーを中心に、<span class="hl">営業組織を現場から</span>立ち上げてきました。</h2>
       <p class="lead">その一部をご紹介します。守秘のため社名は伏せています。</p>
     </div>
     <div class="cases">
@@ -1037,6 +935,84 @@ footer .wrap{padding-block:32px;display:flex;flex-wrap:wrap;justify-content:spac
   </div>
 </section>
 
+<section class="band night2" id="why">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">WHY NOW</p>
+      <h2 class="h2">分析も資料づくりも定型業務も、<br><span class="hl">AIがこなす時代</span>になりました。</h2>
+      <p class="lead">だからこそ、高いお金を払う価値があるのは、AIには代われない部分だけです。スタサポは、その部分に絞って伴走します。</p>
+    </div>
+    <div class="versus">
+      <div class="vs">
+        <p class="k">高額なコンサルティング</p>
+        <h3>分析と提案書を納品</h3>
+        <p>市場分析、課題の整理、施策の提案。きれいな資料が届いても、現場で動かすのは自社です。</p>
+        <p class="ai">→ 分析と資料は、AIでかなり代わりが利く</p>
+      </div>
+      <div class="vs">
+        <p class="k">BPO・作業代行</p>
+        <h3>決まった作業を外に出す</h3>
+        <p>入力、集計、リスト作成。作業は進んでも、社内に仕組みとノウハウが残りません。</p>
+        <p class="ai">→ 定型の作業は、AIと外注で十分に回る</p>
+      </div>
+      <div class="vs us">
+        <p class="k">スタサポ</p>
+        <h3>想いを言葉にし、現場で動く形に</h3>
+        <p>社長の頭の中にある課題と想いを聞き取って言語化し、マネージャーの役割と、日々の手順・数字の追い方まで落とし込みます。</p>
+        <p class="ai">→ 人と組織に入り込む、この部分はAIにはできない</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band white" id="position">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">POSITION</p>
+      <h2 class="h2">考えるだけでも、作業だけでもない。<br><span class="hl">課題整理から実働・引き継ぎまで</span>一気通貫で。</h2>
+      <p class="lead">コンサルティングは「考える」ところまで、BPOは決められた「作業」だけ。スタサポは、社長の考えを言葉にするところから、現場に入って動かし、社内に引き継ぐところまでを担います。</p>
+    </div>
+    <div class="pos">
+      <div class="pos-grid" role="table" aria-label="コンサルティング・BPO・スタサポの対応範囲の比較">
+        <div role="row" style="display:contents">
+          <span></span>
+          <p class="pos-h" role="columnheader"><b>①</b>課題の整理・言語化</p>
+          <p class="pos-h" role="columnheader"><b>②</b>戦略・設計</p>
+          <p class="pos-h" role="columnheader"><b>③</b>現場への導入</p>
+          <p class="pos-h" role="columnheader"><b>④</b>運用・実働</p>
+          <p class="pos-h" role="columnheader"><b>⑤</b>社内への引き継ぎ</p>
+        </div>
+        <div role="row" style="display:contents">
+          <p class="pos-name" role="rowheader">コンサルティング<small>考える・提案する</small></p>
+          <div class="pos-bar c" style="grid-column:span 2"><span>分析と提案書を納品</span></div>
+          <div class="pos-gap" style="grid-column:span 3">実行は自社で</div>
+        </div>
+        <div role="row" style="display:contents">
+          <p class="pos-name" role="rowheader">BPO・代行<small>決められた作業</small></p>
+          <div class="pos-gap" style="grid-column:span 3">何をやるかは自社で</div>
+          <div class="pos-bar b"><span>作業代行</span></div>
+          <div class="pos-gap">残らない</div>
+        </div>
+        <div role="row" style="display:contents">
+          <p class="pos-name" role="rowheader" style="color:var(--blue)">スタサポ<small>COOの役割を担う右腕</small></p>
+          <div class="pos-bar us" style="grid-column:span 5"><span>言語化から設計、<em>現場での実働</em>、社内への引き継ぎまで一気通貫</span></div>
+        </div>
+      </div>
+      <p class="pos-legend"><span><b>①</b>課題の整理・言語化</span><span><b>②</b>戦略・設計</span><span><b>③</b>現場への導入</span><span><b>④</b>運用・実働</span><span><b>⑤</b>社内への引き継ぎ</span></p>
+      <div class="pos-wrap">
+        <table class="pos-tbl">
+          <thead><tr><th></th><th>コンサルティング</th><th>BPO・代行</th><th class="us">スタサポ</th></tr></thead>
+          <tbody>
+            <tr><th>扱う範囲</th><td data-l="コンサル">依頼したテーマ（営業戦略など）</td><td data-l="BPO・代行">切り出した作業だけ</td><td class="us" data-l="スタサポ">経営企画・営業・組織・業務・新規事業・管理部門を横断</td></tr>
+            <tr><th>関わり方</th><td data-l="コンサル">外から分析・助言する</td><td data-l="BPO・代行">指示どおりに作業する</td><td class="us" data-l="スタサポ">社内メンバーに近い立場で、一緒に考えて一緒に動く</td></tr>
+            <tr><th>終わったあとに残るもの</th><td data-l="コンサル">提案書・戦略資料</td><td data-l="BPO・代行">作業の結果（ノウハウは外に残る）</td><td class="us" data-l="スタサポ">社内で回る仕組みと、それを回せる人</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="band paper" id="faq">
   <div class="wrap">
     <div class="sec-head">
@@ -1044,21 +1020,16 @@ footer .wrap{padding-block:32px;display:flex;flex-wrap:wrap;justify-content:spac
       <h2 class="h2">よくあるご質問</h2>
     </div>
     <dl class="faq">
-      <div><dt>スタサポはどんなサービスですか？</dt><dd>ベンチャー・スタートアップの社長の右腕としてCOOが担う役割を引き受け、成長を止めている課題を横断で解きほぐし、現場で動く仕組みまで一緒に実装する伴走支援です。対象は営業だけでなく、経営企画、組織・人事、業務・オペレーション、新規事業、管理部門まで。社長の考えを言葉にし、優先順位を付けて重点領域から手を入れます。</dd></div>
-      <div><dt>営業以外の相談もできますか？</dt><dd>できます。営業はスタサポが扱う7つの領域のひとつです。事業計画やKPI・予実の管理、組織図や役割、採用・評価制度、業務フローやマニュアル、外注の切り出し、新規事業の立ち上げ、管理部門の整備、AIを前提にした業務の見直しなど、社長が一人で抱えている課題を横断して扱います。</dd></div>
-      <div><dt>全部の領域を一度に進めるのですか？</dt><dd>いいえ。初月に数字・業務・体制を棚卸しして、いま成長を止めている箇所に優先順位を付けます。そのうえで、効果の大きい重点領域から順番に手を入れます。進めながら、3か月ごとに次の重点領域を見直します。</dd></div>
-      <div><dt>コンサルティングや代行サービスとは何が違いますか？</dt><dd>分析や提案書を渡して終わるのでも、作業を代わりにやるのでもありません。社内に仕組みが残り、最終的に社内の責任者に引き継げる状態をつくることがゴールです。</dd></div>
-      <div><dt>料金はいくらですか？</dt><dd>月額45万円（税別）の1本です。初回商談から7日以内にお申し込みいただくと、初回3か月は月額30万円です。契約は3か月ごとの更新で、初期費用はかかりません。営業代行（1アポ35,000円〜）と商談の実施（1回5,000円）は別料金です。</dd></div>
-      <div><dt>AIの導入（AX）も支援してもらえますか？</dt><dd>はい。月額料金に含まれています。ツールの選定や導入だけで終わるのではなく、業務の棚卸しから始めて、AIに任せる部分と人が担う部分を切り分け、業務フローを組み直します。現場で使われ続けるところまで伴走するのがスタサポのAXです。</dd></div>
-      <div><dt>事業承継した会社も対象ですか？</dt><dd>はい。親族内・社内で事業を継いだ会社向けに、承継プラン（月額80万円＋成果報酬）を用意しています。後継者の右腕として経営と現場の立て直しに入り、営業利益が伸びた分の20%を成果報酬としていただきます。</dd></div>
-      <div><dt>対応できないことはありますか？</dt><dd>労務、リーガルチェックなど士業の領域は、法令上の制限によりお受けできません。必要な場合は専門家と連携して進めます。</dd></div>
-      <div><dt>どんな会社が対象ですか？</dt><dd>社員30〜70名前後（50人の壁に差しかかった段階）のベンチャー・スタートアップが中心で、100名程度まで対応します。フェーズとしては、プロダクトが売れ始め、営業や人員が増えたものの、社長やトップセールスに業務が集中している段階の会社に最も効果が出やすいサービスです。</dd></div>
-      <div><dt>COO・事業責任者を採用するのと比べてどうですか？</dt><dd>年収800万円の人材を採用すると、月約77万円に加えて紹介手数料が約280万円かかり、初年度は約1,204万円になります（試算）。スタサポは月額45万円（早期のお申し込みなら初回3か月は月30万円）で、最短で翌月から始められます。採用が決まるまでのつなぎや、入社する方が成果を出しやすい土台づくりにも使えます。</dd></div>
-      <div><dt>「50人の壁」の営業組織づくりでは、具体的に何をしてもらえますか？</dt><dd>トップセールスの商談を分解して型にし、IS（インサイドセールス）・FS（フィールドセールス）・CS（カスタマーサクセス）の分業を設計します。あわせてHubSpotなどのCRMを週次の営業会議で使う形で定着させ、マネージャーが見る数字と会議体、任せる範囲を決めて、社長が現場から抜けられる状態をつくります。</dd></div>
-<div><dt>年収1,000万円を超えるCOOを採用する場合と比べて、費用対効果はどう違いますか？</dt><dd>年収1,200万円のCOOを採用すると、社会保険料の会社負担と紹介手数料を含めて初年度は約1,800万円になります（試算）。スタサポは年540万円（月額45万円・税別）で、採用コストの3分の1以下です。さらに、最短で翌月から始められ、3か月ごとに見直せるため、採用のミスマッチで半年分の人件費と紹介手数料を失うリスクもありません。</dd></div>
-<div><dt>いきなり大きな契約ではなく、業務委託で小さく始めることはできますか？</dt><dd>できます。スタサポは雇用ではなく業務委託契約で、3か月ごとの更新です。初期費用はかからず、初回商談から7日以内のお申し込みなら初回3か月は月額30万円（税別）で始められます。最初の3か月で効果を確かめてから、継続するかを判断していただけます。</dd></div>
-<div><dt>支援はオンラインですか？</dt><dd>オンライン中心で、必要に応じて訪問します。時間単位の契約ではないため、決まった稼働時間はありません。日々のやり取りはSlackで行い、対応は平日（土日祝日・年末年始を除く）です。全国の企業に対応できます。</dd></div>
-      <div><dt>無料相談では何をしますか？</dt><dd>事前に3分ほどのヒアリングにお答えいただき、その内容をもとに「スタサポで何を・どこまでできるか」を整理して前日までにお送りします。当日は45分のオンラインで社長の考えや課題を詳しく伺い、重点領域と進め方、プランを具体的にご提案します。</dd></div>
+      <div><dt>スタサポは営業代行と何が違いますか？</dt><dd>営業代行は「アポや商談を代わりに取る」サービスで、スタサポは「自社で売れ続ける営業組織をつくる」サービスです。スタサポは社長の右腕として現場に入り、KPI設計、インサイドセールスとフィールドセールスの分業、CRMの定着までを実装し、最終的に社内の責任者へ引き継ぎます。</dd></div>
+      <div><dt>営業代行に頼んでも成果が出ないのはなぜですか？</dt><dd>多くの場合、原因は代行会社ではなく「売れる型」が社内で言葉になっていないことにあります。誰に・何を・なぜ今売るのかが決まっていないと、アポは取れても受注につながらず、ノウハウも社内に残りません。スタサポは型づくりから始め、営業代行はその後に使う位置づけで設計します。</dd></div>
+      <div><dt>社長が営業から抜けるには、何から始めればいいですか？</dt><dd>最初にやるのは、社長の商談を分解して「勝ちパターン」と「追わない案件の基準」を言葉にすることです。そのうえでKPIに分解し、型にしやすい部分から分業し、マネージャーに見る数字と会議の進め方を渡すと、社長の時間を少しずつ経営に戻せます。</dd></div>
+      <div><dt>営業マネージャーが採用できない場合はどうすればいいですか？</dt><dd>採用を待たずに、外部のプロがマネージャーの役割を一時的に担い、その間に仕組みをつくるのが現実的です。仕組みができてから採用すると、着任した人が初日から何を見て何を決めればよいか分かるため、ミスマッチを大きく減らせます。</dd></div>
+      <div><dt>COOを採用するのと外部に任せるのでは、費用はどう違いますか？</dt><dd>年収1,200万円のCOOを採用すると、社会保険料と紹介手数料を含めて初年度は約1,800万円かかります（試算）。スタサポは月額45万円（税別）で年540万円、最短で翌月から始められ、3か月ごとに見直せます。</dd></div>
+      <div><dt>対象となる会社の規模やフェーズは？</dt><dd>社員30〜100名のスタートアップ・ベンチャー・中小企業が対象で、中心は30〜70名の「50人の壁」に差しかかった会社です。プロダクトが売れ始め、人は増えたのに、営業が社長やトップセールスに依存している段階で最も効果が出ます。</dd></div>
+      <div><dt>料金はいくらですか？</dt><dd>月額45万円（税別）の1プランです。契約は3か月ごとの更新で初期費用はかからず、初回商談から7日以内のお申し込みなら初回3か月は月額30万円（税別）です。営業代行（1アポ35,000円〜）は別料金のオプションです。</dd></div>
+      <div><dt>どのくらいの期間で成果が出ますか？</dt><dd>最初の1か月で数字・業務・体制を棚卸しして優先順位を決め、2か月目から仕組みを現場に入れていきます。3か月ごとに成果と次の重点領域を見直し、社内の責任者が自分で回せる状態になったら引き継ぎます。</dd></div>
+      <div><dt>HubSpotなどのCRMの導入や定着も支援してもらえますか？</dt><dd>はい、導入から定着まで支援します。入力項目とフェーズの定義を決め、週次の営業会議をCRMの画面だけで進める運用にすることで、入力が「手間」ではなく「会議の準備」になり、データが自然に揃っていきます。</dd></div>
+      <div><dt>売上だけでなく、利益や資金繰りも見てもらえますか？</dt><dd>はい、見ます。代表は1級ファイナンシャル・プランニング技能士で、受注数や売上だけでなく、粗利、顧客獲得の回収期間、人件費比率まで営業のKPIに入れて設計します。採用や営業投資の判断を、利益と資金繰りの面からも一緒に考えます。</dd></div>
     </dl>
   </div>
 </section>
@@ -1073,6 +1044,7 @@ footer .wrap{padding-block:32px;display:flex;flex-wrap:wrap;justify-content:spac
         <p class="ttl">スタサポ 事業責任者<br>1級ファイナンシャル・プランニング技能士</p>
         <div class="chips"><span class="chip">営業・組織の立ち上げ多数</span><span class="chip">100名規模の現場を統括</span><span class="chip">COO・経営企画の経験</span><span class="chip">新規事業の立ち上げ</span></div>
         <p class="msg">行政での経験と、独立後に多くの企業の現場に入ってきた経験があります。経営の言葉と現場の言葉の両方が分かることが、私のいちばんの強みです。</p>
+        <p class="msg">COOとしての現場経験と、1級FPとしての財務の視点から、売上だけでなく利益と仕組みが社内に残る営業組織をつくります。</p>
       </div>
       <div class="summary">
         <p class="k">CAREER SUMMARY</p>
