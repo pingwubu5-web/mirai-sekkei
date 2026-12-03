@@ -56,3 +56,6 @@
 - 社員50人の壁を突破するスタートアップの営業組織再設計：https://oyakotoapp.com/stasupo/column/50-wall-sales/
 - ベンチャーのCOO・営業部長採用に1,200万円かけて失敗する前に読む記事（外部プロ活用の損益分岐点）：https://oyakotoapp.com/stasupo/column/coo-cost/
 - 社員30〜60名のベンチャーで営業組織を立て直した事例：https://oyakotoapp.com/stasupo/column/sales-reform-case/
+- 営業代行で成果が出ない5つの理由と、外注前に社内で決めておくこと：https://oyakotoapp.com/stasupo/column/eigyo-daikou-seika-denai/
+- 営業コンサル・営業代行・伴走支援の違い｜費用相場と選び方：https://oyakotoapp.com/stasupo/column/eigyo-consul-daikou-chigai/
+- 営業マネージャーが採用できないときの4つの選択肢｜昇格・外部登用・育成・外部プロ活用の比較：https://oyakotoapp.com/stasupo/column/eigyo-manager-saiyou-dekinai/

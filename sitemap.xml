@@ -16,8 +16,8 @@
   <url><loc>https://oyakotoapp.com/yuigon.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://oyakotoapp.com/ihinseiri.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://oyakotoapp.com/hakajimai.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://oyakotoapp.com/stasupo/</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://oyakotoapp.com/stasupo/column/</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://oyakotoapp.com/stasupo/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://oyakotoapp.com/stasupo/column/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://oyakotoapp.com/stasupo/column/eigyo-soshiki-tsukurikata.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://oyakotoapp.com/stasupo/column/eigyo-sekininsha-saiyou-hiyou.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://oyakotoapp.com/stasupo/column/inside-sales-tachiage.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -32,4 +32,7 @@
   <url><loc>https://oyakotoapp.com/stasupo/column/50-wall-sales/</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://oyakotoapp.com/stasupo/column/coo-cost/</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://oyakotoapp.com/stasupo/column/sales-reform-case/</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://oyakotoapp.com/stasupo/column/eigyo-daikou-seika-denai/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://oyakotoapp.com/stasupo/column/eigyo-consul-daikou-chigai/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://oyakotoapp.com/stasupo/column/eigyo-manager-saiyou-dekinai/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>
