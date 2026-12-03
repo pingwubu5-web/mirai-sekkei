@@ -29,6 +29,8 @@
 - 公式ページ：https://oyakotoapp.com/oyakoto.html
 - アプリ（Web版）：https://oyakoto.expo.app
 - 関連コラム：
+  - 死後手続きの期限 自動計算ツール（亡くなった日を入れると15手続きの期限日を表示）：https://oyakotoapp.com/kigen-keisan.html
+  - 親が亡くなったら最初の24時間でやること（チェックリスト）：https://oyakotoapp.com/saisho-24jikan.html
   - 親が亡くなった後の手続き一覧（期限別チェックリスト）：https://oyakotoapp.com/tetsuzuki.html
   - 死後手続きを管理できるアプリ・チェックリストの選び方：https://oyakotoapp.com/dead-procedures-app.html
   - コラム一覧：https://oyakotoapp.com/columns.html
