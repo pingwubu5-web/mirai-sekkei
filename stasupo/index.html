@@ -372,6 +372,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .hero h1{font-size:clamp(34px,6.2vw,68px);font-weight:900;letter-spacing:.01em;line-height:1.22}
 .hero h1 em{font-style:normal;color:var(--sun)}
 .hero .nb,.btn .nb{display:inline-block}
+.btn:has(>.nb){display:block;text-align:center}
 @media(max-width:480px){.hero .tag{font-size:13px;line-height:1.6}}
 .hero .sub{font-size:clamp(16px,1.8vw,19px);color:var(--on-night);max-width:40em;line-height:1.9}
 .hero .price{display:flex;flex-wrap:wrap;align-items:flex-end;gap:8px 28px}
