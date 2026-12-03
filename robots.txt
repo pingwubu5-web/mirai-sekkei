@@ -1,4 +1,36 @@
+# oyakotoapp.com（一般社団法人みらい設計）
+# 検索エンジンとAI検索・AIアシスタントのクローラーを、すべて許可しています。
+# サイトの概要は /llms.txt、スタサポの詳細は /stasupo/llms-full.txt を参照してください。
+
 User-agent: *
+Allow: /
+
+# 検索エンジン
+User-agent: Googlebot
+Allow: /
+User-agent: Bingbot
+Allow: /
+
+# AI検索・AIアシスタント
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: GPTBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Perplexity-User
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+User-agent: Claude-User
+Allow: /
+User-agent: Applebot-Extended
 Allow: /
 
 Sitemap: https://oyakotoapp.com/sitemap.xml
