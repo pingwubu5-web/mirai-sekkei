@@ -66,13 +66,13 @@
   {
    "@type": "Service",
    "@id": "https://oyakotoapp.com/stasupo/#service",
-   "name": "スタサポ（ハンズオン型 営業組織構築・COO支援）",
+   "name": "スタサポ（現場実装型 営業組織構築・COO代行）",
    "alternateName": [
     "スタサポ",
     "スタートアップ・ベンチャーサポート"
    ],
-   "serviceType": "営業組織構築・COO支援",
-   "description": "スタサポは、一般社団法人みらい設計が運営する、社員30〜100名規模のスタートアップ向け営業組織構築・COO支援サービスです。テレアポを代わりに行う営業代行ではなく、CRM設計とインサイドセールスからフィールドセールスまでの分業体制づくりまで現場に入り、売上だけでなく利益と仕組みを社内に残します。",
+   "serviceType": "営業組織構築・COO代行",
+   "description": "スタサポは、社員30〜70名規模のスタートアップ経営者向けに、創業者に頼った属人営業、プレイングマネージャーの限界、CRMの未定着といった「50人の壁」の営業課題を、IS/FS/CSの分業設計、マネージャー育成、HubSpotなどのCRM定着まで現場で実装して解決する、COO代行型の営業組織構築サービスです。運営は一般社団法人みらい設計です。",
    "url": "https://oyakotoapp.com/stasupo/",
    "provider": {
     "@id": "https://oyakotoapp.com/#organization"
@@ -83,7 +83,7 @@
    },
    "audience": {
     "@type": "BusinessAudience",
-    "audienceType": "スタートアップ・ベンチャー・中小企業の経営者",
+    "audienceType": "社員30〜70名規模のスタートアップ・ベンチャーの経営者・事業責任者",
     "numberOfEmployees": {
      "@type": "QuantitativeValue",
      "minValue": 30,
@@ -102,6 +102,11 @@
      "valueAddedTaxIncluded": false
     },
     "description": "月額・税別・3か月ごとの更新、初期費用なし。初回商談から7日以内のお申し込みで初回3か月は月額30万円（税別）。"
+   },
+   "potentialAction": {
+    "@type": "ReserveAction",
+    "name": "営業組織ボトルネック無料診断（45分）",
+    "target": "https://oyakotoapp.com/stasupo/#contact"
    }
   },
   {
@@ -185,6 +190,22 @@
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "はい、見ます。代表は1級ファイナンシャル・プランニング技能士で、受注数や売上だけでなく、粗利、顧客獲得の回収期間、人件費比率まで営業のKPIに入れて設計します。採用や営業投資の判断を、利益と資金繰りの面からも一緒に考えます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "営業顧問サービスとは何が違いますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "営業顧問は経験者の助言や人脈の紹介が中心で、実行は自社が担います。スタサポは週次の会議と現場に入り、分業設計、プレイブック、CRMダッシュボード、週次会議体を一緒につくって、社内のマネージャーに引き継ぐところまで担います。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "無料診断では何をしますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "現状の体制とCRMの運用状況から、営業の詰まりポイントを整理します。事前に3分ほどのヒアリングにお答えいただき、その内容をもとに詰まっている箇所の仮説を前日までにお送りし、当日は45分のオンラインで進め方をお伝えします。"
      }
     }
    ],
@@ -621,6 +642,45 @@ footer .wrap{padding-block:32px;display:flex;flex-wrap:wrap;justify-content:spac
   .mbar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:40;background:rgba(8,16,56,.94);backdrop-filter:blur(8px);border-top:1px solid rgba(111,139,255,.25);padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
   .mbar .btn{display:flex;justify-content:center;width:100%;padding:14px 20px;font-size:15px}
 }
+
+/* cause flow (renamed) */
+.cflow{display:flex;flex-wrap:wrap;align-items:center;gap:12px 0;list-style:none;padding:0;margin:8px 0 0}
+.cflow li{position:relative;background:rgba(255,255,255,.06);border:1px solid rgba(111,139,255,.35);border-radius:999px;padding:10px 18px;font-weight:700;font-size:15px;color:var(--on-night)}
+.cflow li:not(:last-child){margin-right:40px}
+.cflow li:not(:last-child)::after{content:"→";position:absolute;right:-28px;top:50%;transform:translateY(-50%);color:var(--sun);font-weight:900}
+.cflow li:last-child{background:var(--sun);color:var(--ink);border-color:var(--sun)}
+/* mid CTA */
+.mid-cta{margin-top:36px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 24px;padding:24px 28px;border-radius:16px;background:var(--card);border:1px solid var(--line)}
+.mid-cta p{font-weight:700;font-size:16px;max-width:36em}
+.mid-cta.dark{background:rgba(255,255,255,.05);border-color:rgba(111,139,255,.3);color:var(--on-night)}
+/* 5-col compare */
+table.cmp5{min-width:1000px}
+/* case study */
+.cs-h{font-size:20px;font-weight:900;margin:8px 0 16px}
+.baas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-bottom:44px}
+.baa{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;display:flex;flex-direction:column;gap:14px}
+.baa-co{font-size:14px;color:var(--sub)}.baa-co b{display:block;font-size:20px;color:var(--ink);font-weight:900}
+.baa dl{margin:0;display:flex;flex-direction:column;gap:10px}
+.baa dt{font-family:var(--display);font-size:12px;font-weight:800;letter-spacing:.16em;color:var(--blue)}
+.baa dd{margin:2px 0 0;font-size:15px}
+.baa .aft{background:#FFF8DB;border-radius:10px;padding:10px 12px}.baa .aft dd{font-weight:900;font-size:17px}
+/* roadmap */
+.road{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;position:relative}
+.rstep{background:var(--paper);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:8px;border-top:4px solid var(--blue)}
+.rstep:last-child{border-top-color:var(--sun)}
+.rstep .when{font-family:var(--display);font-weight:800;font-size:14px;letter-spacing:.08em;color:var(--blue)}
+.rstep h3{font-size:19px;font-weight:900}
+.rstep p{font-size:14.5px;color:var(--sub)}
+.rstep .out{margin-top:auto;background:var(--card);border-radius:10px;padding:10px 12px;color:var(--ink);font-weight:700}
+.rstep .out b{display:block;font-size:12px;color:var(--blue);letter-spacing:.06em}
+/* articles */
+.arts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.art{display:flex;flex-direction:column;gap:10px;padding:22px;border-radius:16px;border:1px solid var(--line);background:var(--paper);text-decoration:none;color:var(--ink)}
+.art:hover{border-color:var(--blue)}
+.art .kw{align-self:flex-start;font-size:12px;font-weight:700;color:var(--blue);background:#E6EAFF;border-radius:999px;padding:3px 10px}
+.art b{font-size:16px;line-height:1.6}
+.art .more{margin-top:auto;font-size:13px;font-weight:700;color:var(--blue)}
+@media (max-width:960px){.baas,.road,.arts{grid-template-columns:minmax(0,1fr)}}
 </style>
 
 <header class="top">
@@ -637,7 +697,7 @@ footer .wrap{padding-block:32px;display:flex;flex-wrap:wrap;justify-content:spac
       <a href="./column/">コラム</a>
       <a href="#profile">担当者</a>
     </nav>
-    <a class="btn btn-sun" href="#contact">無料相談を申し込む</a>
+    <a class="btn btn-sun" href="#contact">無料診断を申し込む</a>
   </div>
 </header>
 
@@ -652,7 +712,7 @@ footer .wrap{padding-block:32px;display:flex;flex-wrap:wrap;justify-content:spac
       <p class="price-note">税別・3か月ごとの更新。<br>初回商談から7日以内のお申し込みで<strong>初回3か月は月30万円</strong>。</p>
     </div>
     <div class="ctas">
-      <a class="btn btn-sun" href="#contact">無料相談（45分）を申し込む →</a>
+      <a class="btn btn-sun" href="#contact">営業組織ボトルネック無料診断（45分）を申し込む →</a>
       <a class="btn btn-ghost" href="#compare">営業代行との違いを見る</a>
     </div>
   </div>
@@ -663,7 +723,7 @@ footer .wrap{padding-block:32px;display:flex;flex-wrap:wrap;justify-content:spac
 <div class="def-box">
 <p class="eyebrow">ABOUT</p>
 <h2 class="def-h">スタサポとは</h2>
-<p class="def-text">スタサポは、一般社団法人みらい設計が運営する、社員30〜70名を中心としたベンチャー向けの営業組織構築・COO支援サービスです。テレアポを代わりに行う営業代行ではなく、CRM設計とインサイドセールスからフィールドセールスまでの分業体制づくりまで現場に入り、売上だけでなく利益と仕組みを社内に残します。</p>
+<p class="def-text">スタサポは、社員30〜70名規模のスタートアップ経営者向けに、創業者に頼った属人営業、プレイングマネージャーの限界、CRMの未定着といった「50人の壁」の営業課題を、IS/FS/CSの分業設計、マネージャー育成、HubSpotなどのCRM定着まで現場で実装して解決する、COO代行型の営業組織構築サービスです。運営は一般社団法人みらい設計で、テレアポを代わりに行う営業代行ではなく、売上だけでなく利益と仕組みを社内に残すことを目的にしています。</p>
 </div>
 </div>
 </section>
@@ -672,18 +732,17 @@ footer .wrap{padding-block:32px;display:flex;flex-wrap:wrap;justify-content:spac
   <div class="wrap">
     <div class="sec-head">
       <p class="eyebrow">PROBLEM</p>
-      <h2 class="h2">その営業の悩み、<span class="hl">人を増やしても外注しても</span>解決しない理由があります。</h2>
+      <h2 class="h2">「50人の壁」で起きる、<span class="hl">営業の4つの詰まり</span>。</h2>
       <p class="lead">社員が30〜70名に増えると、創業期のやり方が通用しなくなります。いわゆる「50人の壁」です。次のどれかに当てはまるなら、営業組織を組み直すタイミングです。</p>
     </div>
     <div class="probs">
-      <div class="prob"><span class="chk">✓</span><div><h3>営業代行に頼んだが、アポは来ても受注と仕組みが残らない</h3><p>売れる型が社内で言葉になっていないまま外に出すと、成果もノウハウも社外に残ります。</p></div></div>
-      <div class="prob"><span class="chk">✓</span><div><h3>社長が商談に出ないと、売上が止まる</h3><p>受注の大半を社長が持ち、営業の最前線から抜けられない。</p></div></div>
-      <div class="prob"><span class="chk">✓</span><div><h3>営業マネージャーが採用できない、昇格させても機能しない</h3><p>優秀なプレイヤーを上げたが、自分で売りに行ってしまい、メンバーが育たない。</p></div></div>
-      <div class="prob"><span class="chk">✓</span><div><h3>新人が売れるまで半年以上かかる</h3><p>営業資料やトークが個人任せで、教える内容が人によって違う。</p></div></div>
-      <div class="prob"><span class="chk">✓</span><div><h3>数字が見えず、打ち手が勘頼みになっている</h3><p>どの案件がどこで止まっているか分からず、社長が報告を待たないと状況が見えない。</p></div></div>
-      <div class="prob"><span class="chk">✓</span><div><h3>売上は伸びたのに、利益と現金が残らない</h3><p>粗利や回収期間を見ないまま人と販促を増やし、忙しいのに手元にお金が残らない。</p></div></div>
+      <div class="prob"><span class="chk">✓</span><div><h3>社長・エースの属人営業が限界で、採用したメンバーが育たない</h3><p>受注の大半を社長やトップセールスが持ち、新しく入った人に教える型がない。結局、売れる人が売り続けるしかない。</p></div></div>
+      <div class="prob"><span class="chk">✓</span><div><h3>プレイヤーをマネージャーに昇格させたが、マネジメントの型がなく疲弊している</h3><p>見る数字も会議の進め方も決まらないまま、自分の数字とメンバーの管理を両方抱えて、本人が潰れかけている。</p></div></div>
+      <div class="prob"><span class="chk">✓</span><div><h3>HubSpotやSFAを入れたが入力されず、予実とパイプラインがブラックボックス</h3><p>入力が会議で使われないので誰も更新しない。結局、社長が一人ずつ状況を聞いて回っている。</p></div></div>
+      <div class="prob"><span class="chk">✓</span><div><h3>テレアポ代行に外注したが、アポの質が低く社内にノウハウが残らない</h3><p>アポの件数は来ても受注につながらない。契約を止めたら、何が刺さって何がだめだったかも分からない。</p></div></div>
     </div>
     <p class="lead" style="margin-top:24px"><a href="./column/50-wall-sales/" class="hl" style="font-weight:700">50人の壁を突破する営業組織再設計の進め方 →</a></p>
+    <div class="mid-cta"><p>ひとつでも当てはまるなら、まずは詰まりポイントの整理から。現状の体制とCRMの運用を伺い、どこから手をつけるかを一緒に決めます。</p><a class="btn btn-sun" href="#contact">営業組織ボトルネック無料診断（45分）を申し込む →</a></div>
   </div>
 </section>
 
@@ -694,7 +753,7 @@ footer .wrap{padding-block:32px;display:flex;flex-wrap:wrap;justify-content:spac
       <h2 class="h2">原因は「人」ではなく、<span class="hl">社長の頭の中の判断</span>が仕組みになっていないこと。</h2>
       <p class="lead">創業期の営業は、社長の「誰に・何を・なぜ今」という判断と熱量で成り立っています。その判断が言葉や数字になっていないため、人を採っても外注しても再現できません。スタサポは、この判断を順番に仕組みへ置き換えます。</p>
     </div>
-    <ol class="flow" aria-label="社長の判断を仕組みに置き換える順番">
+    <ol class="cflow" aria-label="社長の判断を仕組みに置き換える順番">
       <li>社長の暗黙知</li><li>言語化</li><li>KPI設計</li><li>IS/FS/CSの分業</li><li>CRMで見える化</li><li>マネージャーへ引き継ぎ</li>
     </ol>
   </div>
@@ -727,108 +786,31 @@ footer .wrap{padding-block:32px;display:flex;flex-wrap:wrap;justify-content:spac
   </div>
 </section>
 
-<section class="band white" id="domains" style="padding-top:0">
-  <div class="wrap">
-    <div class="sec-head">
-      <p class="eyebrow">DOMAINS</p>
-      <h2 class="h2">営業はその一角。<span class="hl">会社の課題を横断で</span>扱います。</h2>
-      <p class="lead">社長が一人で抱えている課題を、7つの領域でまとめて扱います。全部を一度にではなく、いま成長を止めている箇所から優先順位を付けて手を入れます。</p>
-    </div>
-    <div class="doms">
-      <div class="dom"><p class="no">01</p><h3>経営企画</h3><p>社長の考えの言語化、事業計画・KPIツリー、予実管理、経営会議の設計と運営。</p></div>
-      <div class="dom"><p class="no">02</p><h3>営業・マーケティング</h3><p>営業プロセスとKPI、インサイドセールスの立ち上げ、トーク・マニュアル、営業代行など外部パートナーの選定と管理。</p></div>
-      <div class="dom"><p class="no">03</p><h3>組織・人事</h3><p>組織図と役割分担、採用（要件定義〜面接設計）、評価・報酬制度、マネージャーの育成。</p></div>
-      <div class="dom"><p class="no">04</p><h3>業務・オペレーション</h3><p>業務フローの見える化、マニュアル化、BPO・外注の切り出し、カスタマーサポートやコールセンターの体制づくり。</p></div>
-      <div class="dom"><p class="no">05</p><h3>新規事業</h3><p>新しいサービスの企画・検証・立ち上げ、提供体制と収支の設計。</p></div>
-      <div class="dom"><p class="no">06</p><h3>管理部門</h3><p>契約・請求・入金の流れの整備、資金繰りの見える化、バックオフィスのツール導入。</p></div>
-      <div class="dom ax"><p class="no">07 ／ 標準で含まれます</p><h3>AX（AI前提の業務再設計）</h3><p>AIツールを入れて終わりにはしません。業務の棚卸しから始めて、AIに任せる仕事と人が担う仕事を切り分け、業務フローそのものを組み直します。マニュアル化と現場への定着まで、一緒に手を動かします。</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="band paper" id="features">
-  <div class="wrap">
-    <div class="sec-head">
-      <p class="eyebrow">FEATURES</p>
-      <h2 class="h2">助言で終わらせない、4つのこだわり。</h2>
-    </div>
-    <div class="feats">
-      <div class="feat"><h3>経営者と直接、言葉をつくる</h3><p>窓口担当を通さず、社長と直接話します。数字の裏にある想いや迷いまで聞き取り、社内で共有できる言葉にします。</p></div>
-      <div class="feat"><h3>現場に合わせてかみ砕く</h3><p>理想の型を押しつけず、今いるメンバーとツールで回る形に合わせます。マネージャーが自分の言葉で説明できるところまで落とし込みます。</p></div>
-      <div class="feat"><h3>自分の手で実装する</h3><p>KPIシートや予実表、業務フロー、マニュアル、採用要件、CRMなどのツール設定まで、手を動かしてつくります。</p></div>
-      <div class="feat"><h3>数字で改善し続ける</h3><p>週次の定例で数字を見て、打ち手を決めて、翌週に結果を確認します。最終的には社内の責任者に引き継げる状態をつくります。</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="band paper" id="steps" style="padding-top:0">
-  <div class="wrap">
-    <div class="sec-head">
-      <p class="eyebrow">STEP</p>
-      <h2 class="h2">営業組織の立ち上げから自走まで、3ステップで進めます。</h2>
-    </div>
-    <div class="steps">
-      <div class="step"><p class="no">STEP 1</p><p class="when">1か月目</p><h3>言語化・棚卸し</h3><p>社長の考えを言葉にし、数字・業務・体制を棚卸しして、成長を止めている箇所と優先順位をレポートにします。</p></div>
-      <div class="step mid"><p class="no">STEP 2</p><p class="when">2か月目〜</p><h3>設計・実装</h3><p>重点領域から、KPIと予実管理、プロセス、役割分担、マニュアルを設計し、現場に入れて動かします。</p></div>
-      <div class="step last"><p class="no">STEP 3</p><p class="when">定着期</p><h3>運用・引き継ぎ</h3><p>週次の数字で打ち手を回し、社内の責任者に引き継げる状態をつくります。次の重点領域も3か月ごとに見直します。</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="band night" id="hiring">
-  <div class="wrap">
-    <div class="sec-head">
-      <p class="eyebrow">VS HIRING</p>
-      <h2 class="h2">COO・営業部長を採用するより、外部に任せる方が<span class="hl">安く・早く</span>始められる。</h2>
-    </div>
-    <div class="hire">
-      <div class="gap-num">
-        <p class="k">初年度の費用の差（試算）</p>
-        <p class="n">約664<small>万円</small></p>
-        <p>採用：月77万円×12か月＋紹介手数料280万円＝約1,204万円<br>スタサポ：月45万円×12か月＝540万円（早期申込なら495万円）</p>
-      </div>
-      <div>
-        <div class="tbl-wrap">
-          <table class="cmp">
-            <thead><tr><th></th><th>COO・事業責任者を1人採用</th><th class="us">スタサポ</th></tr></thead>
-            <tbody>
-              <tr><th>毎月の費用</th><td>約77万円<br>（年収800万円＋社会保険料）</td><td class="us">45万円<br>（早期申込なら初回3か月は30万円）</td></tr>
-              <tr><th>初期費用</th><td>紹介手数料 約280万円</td><td class="us">0円</td></tr>
-              <tr><th>始められる時期</th><td>募集から入社まで数か月</td><td class="us">最短で翌月から</td></tr>
-              <tr><th>合わなかったとき</th><td>簡単には見直せない</td><td class="us">3か月ごとに見直し</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="fine">金額は税別。採用側は年収800万円、社会保険料の会社負担約15%、紹介手数料35%で試算した目安です。</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="band night" id="compare" style="padding-top:0">
+<section class="band night" id="compare">
 <div class="wrap">
 <div class="sec-head">
 <p class="eyebrow">COMPARISON</p>
-<h2 class="h2">テレアポ・営業代行、戦略コンサル、<span class="hl">スタサポの違い</span></h2>
-<p class="lead">営業代行は「アポを代わりに取る」、戦略コンサルは「戦略を提案する」、スタサポは「自社で売れる営業組織をつくる」サービスです。</p>
+<h2 class="h2">テレアポ代行・戦略コンサル・営業顧問と、<span class="hl">現場実装型のスタサポ</span>の違い</h2>
+<p class="lead">テレアポ代行は「アポを取る」、戦略コンサルは「戦略を提案する」、営業顧問は「知見と人脈を貸す」サービスです。スタサポは、現場に入って「自社で売れる営業組織をつくる」ところまでを担います。</p>
 </div>
 <div class="tbl-wrap">
-<table class="cmp cmp4">
-<caption class="fine" style="caption-side:bottom;text-align:left">テレアポ・営業代行、戦略コンサル、スタサポ（ハンズオン型 営業組織構築・COO支援）の比較。費用は税別の目安で、営業代行は成果報酬型の一般的な相場です。</caption>
+<table class="cmp cmp4 cmp5">
+<caption class="fine" style="caption-side:bottom;text-align:left">一般的なテレアポ代行、戦略コンサル、営業顧問マッチング、スタサポ（現場実装型の営業組織構築・COO代行）の比較。費用は税別の目安で、テレアポ代行は成果報酬型の一般的な相場です。</caption>
 <thead>
-<tr><th scope="col">比較項目</th><th scope="col">一般的なテレアポ・営業代行</th><th scope="col">戦略コンサル</th><th scope="col" class="us">スタサポ</th></tr>
+<tr><th scope="col">比較項目</th><th scope="col">一般的なテレアポ代行</th><th scope="col">戦略コンサル</th><th scope="col">営業顧問マッチング</th><th scope="col" class="us">スタサポ（現場実装型）</th></tr>
 </thead>
 <tbody>
-<tr><th scope="row">目的</th><td>目先のアポ・商談を増やす</td><td>戦略と施策を提案する</td><td class="us">自社で売れ続ける営業組織をつくる</td></tr>
-<tr><th scope="row">やること</th><td>架電・商談設定などの作業代行</td><td>市場分析・戦略立案・提案書作成</td><td class="us">営業戦略・KPI設計、IS/FS/CSの分業、CRM設計と定着、採用・育成まで現場で実装</td></tr>
-<tr><th scope="row">関与の深さ</th><td>決められた作業の範囲のみ</td><td>会議と資料が中心、実行は自社</td><td class="us">社長の右腕として週次の会議と現場に入る</td></tr>
-<tr><th scope="row">社内に残るもの</th><td>アポの結果のみ（ノウハウは社外に残る）</td><td>提案書・戦略資料</td><td class="us">仕組み（KPI・プロセス・CRM・マニュアル）と、それを回すマネージャー</td></tr>
-<tr><th scope="row">費用の目安</th><td>成果報酬型で1アポ1.5万〜3万円程度が相場</td><td>プロジェクト単位の個別見積もり</td><td class="us">月額45万円（税別）、3か月ごとの更新、初期費用0円</td></tr>
-<tr><th scope="row">財務・利益の視点</th><td>対象外（件数が成果）</td><td>テーマによる</td><td class="us">1級FPの視点で、粗利・回収期間・人件費比率まで営業KPIに入れる</td></tr>
-<tr><th scope="row">向いている会社</th><td>型ができていて、アポの量だけ足りない会社</td><td>方向性そのものを見直したい会社</td><td class="us">社員30〜100名で、社長やトップセールスに営業が依存している会社</td></tr>
+<tr><th scope="row">目的</th><td>目先のアポ・商談を増やす</td><td>戦略と施策を提案する</td><td>経験者の知見や人脈を借りる</td><td class="us">自社で売れ続ける営業組織をつくる</td></tr>
+<tr><th scope="row">やること</th><td>架電・商談設定などの作業代行</td><td>市場分析・戦略立案・提案書作成</td><td>定例での助言・壁打ち、人脈の紹介</td><td class="us">IS/FS/CSの分業設計、KPI、プレイブック、CRM定着、マネージャー育成を現場で実装</td></tr>
+<tr><th scope="row">関与の深さ</th><td>決められた作業の範囲のみ</td><td>会議と資料が中心、実行は自社</td><td>月数回の定例や紹介が中心、実行は自社</td><td class="us">社長の右腕として週次の会議と現場に入る</td></tr>
+<tr><th scope="row">社内に残るもの</th><td>アポの結果のみ（ノウハウは社外に残る）</td><td>提案書・戦略資料</td><td>助言の内容と、紹介された人脈</td><td class="us">分業設計・プレイブック・CRMダッシュボード・週次会議体と、それを回すマネージャー</td></tr>
+<tr><th scope="row">費用の目安</th><td>成果報酬型で1アポ1.5万〜3万円程度が相場</td><td>プロジェクト単位の個別見積もり</td><td>顧問ごとの月額報酬（関わる頻度で変わる）</td><td class="us">月額45万円（税別）、3か月ごとの更新、初期費用0円</td></tr>
+<tr><th scope="row">財務・利益の視点</th><td>対象外（件数が成果）</td><td>テーマによる</td><td>顧問の経歴による</td><td class="us">1級FPの視点で、粗利・回収期間・人件費比率まで営業KPIに入れる</td></tr>
+<tr><th scope="row">向いている会社</th><td>型ができていて、アポの量だけ足りない会社</td><td>方向性そのものを見直したい会社</td><td>特定の業界の人脈や、経験者の助言がほしい会社</td><td class="us">社員30〜70名で、社長やエースに営業が依存し、仕組みをつくる人がいない会社</td></tr>
 </tbody>
 </table>
 </div>
+    <div class="mid-cta dark"><p>自社にどれが合うか迷ったら、診断の場で一緒に整理します。スタサポが合わない場合は、そうお伝えします。</p><a class="btn btn-sun" href="#contact">営業組織ボトルネック無料診断（45分）を申し込む →</a></div>
 </div>
 </section>
 
@@ -837,8 +819,18 @@ footer .wrap{padding-block:32px;display:flex;flex-wrap:wrap;justify-content:spac
     <div class="sec-head">
       <p class="eyebrow">TRACK RECORD</p>
       <h2 class="h2">社員15〜60名規模のベンチャーを中心に、<span class="hl">営業組織を現場から</span>立ち上げてきました。</h2>
-      <p class="lead">その一部をご紹介します。守秘のため社名は伏せています。</p>
+      <p class="lead">その一部をご紹介します。守秘のため社名は伏せ、数字は物部が担当した範囲での実績を記載しています。</p>
     </div>
+    <h3 class="cs-h">ケーススタディ（Before → Action → After）</h3>
+    <div class="baas">
+      <article class="baa"><p class="baa-co"><b>D社</b>産廃・リサイクル業界向けSaaS（配車・受付システム）／社員15名</p>
+        <dl><div><dt>Before</dt><dd>営業組織がなく、営業の仕組みをゼロからつくる必要があった</dd></div><div><dt>Action</dt><dd>COOとして参画し、営業組織を立ち上げ</dd></div><div class="aft"><dt>After</dt><dd>事業成長率150%</dd></div></dl></article>
+      <article class="baa"><p class="baa-co"><b>B社</b>飲食店・酒販店向けAIプロダクト／社員30名・フルリモート</p>
+        <dl><div><dt>Before</dt><dd>営業体制が整っておらず、採用と収支の管理も含めて立ち上げる必要があった</dd></div><div><dt>Action</dt><dd>営業体制の構築責任者として、営業人員の採用と営業部門の収支管理まで担当</dd></div><div class="aft"><dt>After</dt><dd>月70〜100件のアポを獲得できる体制を構築</dd></div></dl></article>
+      <article class="baa"><p class="baa-co"><b>A社</b>SaaS企業向けアポ獲得代行／社員60名・フルリモート</p>
+        <dl><div><dt>Before</dt><dd>フルリモートの組織で、アポを安定して供給し続ける体制が必要だった</dd></div><div><dt>Action</dt><dd>PMM兼コーポレート責任者として、アポを供給する体制を運営</dd></div><div class="aft"><dt>After</dt><dd>月100〜120件のアポを継続して供給</dd></div></dl></article>
+    </div>
+    <h3 class="cs-h">そのほかの支援実績</h3>
     <div class="cases">
       <div class="case">
         <div class="who"><span class="co">A社</span><p class="ind"><b>SaaS企業向けアポ獲得代行</b>60名・フルリモート</p></div>
@@ -879,6 +871,86 @@ footer .wrap{padding-block:32px;display:flex;flex-wrap:wrap;justify-content:spac
         <div class="who"><span class="co">土台</span><p class="ind"><b>金融系コールセンター</b>100名規模のセンター長</p></div>
         <p class="kpi">離職率2<small>%</small></p>
         <p class="role"><b>評価：</b>社長表彰。大人数の現場を数字と仕組みで回してきた経験が土台です</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band white" id="steps">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">ROADMAP</p>
+      <h2 class="h2">契約から6か月で、<span class="hl">社内に何が残るか</span>。</h2>
+      <p class="lead">1か月目に詰まりを診断し、3か月目までに分業設計・プレイブック・CRMダッシュボード・週次会議体をつくり、6か月目までに社内のマネージャーへ引き継ぎます。契約は3か月ごとに見直せます。</p>
+    </div>
+    <div class="road">
+      <div class="rstep"><p class="when">1か月目</p><h3>診断・言語化</h3><p>社長と現場へのヒアリング、数字・業務・CRMの棚卸しをして、ボトルネックと優先順位を決めます。</p><p class="out"><b>社内に残るもの</b>現状診断レポート、優先順位表</p></div>
+      <div class="rstep"><p class="when">2か月目</p><h3>分業設計・型づくり</h3><p>IS/FS/CSの役割と受け渡しの条件を設計し、KPIツリーと商談のトークを型にします。</p><p class="out"><b>社内に残るもの</b>分業設計書、KPIツリー、営業プレイブック初版</p></div>
+      <div class="rstep"><p class="when">3か月目</p><h3>CRMと会議体の実装</h3><p>HubSpotなどのフェーズ定義・入力ルール・ダッシュボードをつくり、週次の営業会議を始めます。</p><p class="out"><b>社内に残るもの</b>CRMダッシュボード、週次会議の型</p></div>
+      <div class="rstep"><p class="when">4〜6か月目</p><h3>運用・引き継ぎ</h3><p>マネージャーが会議を回し、スタサポは確認役に移ります。数字を見てプレイブックを直し、社内に引き継ぎます。</p><p class="out"><b>社内に残るもの</b>改訂版プレイブック、マネージャーの運用手順、引き継ぎ計画</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band paper" id="features">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">FEATURES</p>
+      <h2 class="h2">助言で終わらせない、4つのこだわり。</h2>
+    </div>
+    <div class="feats">
+      <div class="feat"><h3>経営者と直接、言葉をつくる</h3><p>窓口担当を通さず、社長と直接話します。数字の裏にある想いや迷いまで聞き取り、社内で共有できる言葉にします。</p></div>
+      <div class="feat"><h3>現場に合わせてかみ砕く</h3><p>理想の型を押しつけず、今いるメンバーとツールで回る形に合わせます。マネージャーが自分の言葉で説明できるところまで落とし込みます。</p></div>
+      <div class="feat"><h3>自分の手で実装する</h3><p>KPIシートや予実表、業務フロー、マニュアル、採用要件、CRMなどのツール設定まで、手を動かしてつくります。</p></div>
+      <div class="feat"><h3>数字で改善し続ける</h3><p>週次の定例で数字を見て、打ち手を決めて、翌週に結果を確認します。最終的には社内の責任者に引き継げる状態をつくります。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band white" id="domains">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">DOMAINS</p>
+      <h2 class="h2">営業はその一角。<span class="hl">会社の課題を横断で</span>扱います。</h2>
+      <p class="lead">社長が一人で抱えている課題を、7つの領域でまとめて扱います。全部を一度にではなく、いま成長を止めている箇所から優先順位を付けて手を入れます。</p>
+    </div>
+    <div class="doms">
+      <div class="dom"><p class="no">01</p><h3>経営企画</h3><p>社長の考えの言語化、事業計画・KPIツリー、予実管理、経営会議の設計と運営。</p></div>
+      <div class="dom"><p class="no">02</p><h3>営業・マーケティング</h3><p>営業プロセスとKPI、インサイドセールスの立ち上げ、トーク・マニュアル、営業代行など外部パートナーの選定と管理。</p></div>
+      <div class="dom"><p class="no">03</p><h3>組織・人事</h3><p>組織図と役割分担、採用（要件定義〜面接設計）、評価・報酬制度、マネージャーの育成。</p></div>
+      <div class="dom"><p class="no">04</p><h3>業務・オペレーション</h3><p>業務フローの見える化、マニュアル化、BPO・外注の切り出し、カスタマーサポートやコールセンターの体制づくり。</p></div>
+      <div class="dom"><p class="no">05</p><h3>新規事業</h3><p>新しいサービスの企画・検証・立ち上げ、提供体制と収支の設計。</p></div>
+      <div class="dom"><p class="no">06</p><h3>管理部門</h3><p>契約・請求・入金の流れの整備、資金繰りの見える化、バックオフィスのツール導入。</p></div>
+      <div class="dom ax"><p class="no">07 ／ 標準で含まれます</p><h3>AX（AI前提の業務再設計）</h3><p>AIツールを入れて終わりにはしません。業務の棚卸しから始めて、AIに任せる仕事と人が担う仕事を切り分け、業務フローそのものを組み直します。マニュアル化と現場への定着まで、一緒に手を動かします。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band night" id="hiring">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">VS HIRING</p>
+      <h2 class="h2">COO・営業部長を採用するより、外部に任せる方が<span class="hl">安く・早く</span>始められる。</h2>
+    </div>
+    <div class="hire">
+      <div class="gap-num">
+        <p class="k">初年度の費用の差（試算）</p>
+        <p class="n">約664<small>万円</small></p>
+        <p>採用：月77万円×12か月＋紹介手数料280万円＝約1,204万円<br>スタサポ：月45万円×12か月＝540万円（早期申込なら495万円）</p>
+      </div>
+      <div>
+        <div class="tbl-wrap">
+          <table class="cmp">
+            <thead><tr><th></th><th>COO・事業責任者を1人採用</th><th class="us">スタサポ</th></tr></thead>
+            <tbody>
+              <tr><th>毎月の費用</th><td>約77万円<br>（年収800万円＋社会保険料）</td><td class="us">45万円<br>（早期申込なら初回3か月は30万円）</td></tr>
+              <tr><th>初期費用</th><td>紹介手数料 約280万円</td><td class="us">0円</td></tr>
+              <tr><th>始められる時期</th><td>募集から入社まで数か月</td><td class="us">最短で翌月から</td></tr>
+              <tr><th>合わなかったとき</th><td>簡単には見直せない</td><td class="us">3か月ごとに見直し</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="fine">金額は税別。採用側は年収800万円、社会保険料の会社負担約15%、紹介手数料35%で試算した目安です。</p>
       </div>
     </div>
   </div>
@@ -1030,7 +1102,25 @@ footer .wrap{padding-block:32px;display:flex;flex-wrap:wrap;justify-content:spac
       <div><dt>どのくらいの期間で成果が出ますか？</dt><dd>最初の1か月で数字・業務・体制を棚卸しして優先順位を決め、2か月目から仕組みを現場に入れていきます。3か月ごとに成果と次の重点領域を見直し、社内の責任者が自分で回せる状態になったら引き継ぎます。</dd></div>
       <div><dt>HubSpotなどのCRMの導入や定着も支援してもらえますか？</dt><dd>はい、導入から定着まで支援します。入力項目とフェーズの定義を決め、週次の営業会議をCRMの画面だけで進める運用にすることで、入力が「手間」ではなく「会議の準備」になり、データが自然に揃っていきます。</dd></div>
       <div><dt>売上だけでなく、利益や資金繰りも見てもらえますか？</dt><dd>はい、見ます。代表は1級ファイナンシャル・プランニング技能士で、受注数や売上だけでなく、粗利、顧客獲得の回収期間、人件費比率まで営業のKPIに入れて設計します。採用や営業投資の判断を、利益と資金繰りの面からも一緒に考えます。</dd></div>
+      <div><dt>営業顧問サービスとは何が違いますか？</dt><dd>営業顧問は経験者の助言や人脈の紹介が中心で、実行は自社が担います。スタサポは週次の会議と現場に入り、分業設計、プレイブック、CRMダッシュボード、週次会議体を一緒につくって、社内のマネージャーに引き継ぐところまで担います。</dd></div>
+      <div><dt>無料診断では何をしますか？</dt><dd>現状の体制とCRMの運用状況から、営業の詰まりポイントを整理します。事前に3分ほどのヒアリングにお答えいただき、その内容をもとに詰まっている箇所の仮説を前日までにお送りし、当日は45分のオンラインで進め方をお伝えします。</dd></div>
     </dl>
+  </div>
+</section>
+
+<section class="band white" id="articles">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">COLUMN</p>
+      <h2 class="h2">営業組織の悩みを、<span class="hl">現場の目線で</span>解説しています。</h2>
+    </div>
+    <div class="arts">
+      <a class="art" href="./column/50-wall-sales/"><span class="kw">スタートアップ 50人の壁 営業</span><b>社員50人の壁を突破するスタートアップの営業組織再設計</b><span class="more">記事を読む →</span></a>
+      <a class="art" href="./column/playing-manager-genkai/"><span class="kw">プレイングマネージャー 限界</span><b>プレイングマネージャーの限界｜営業マネージャーが疲弊する原因と、マネジメントの型のつくり方</b><span class="more">記事を読む →</span></a>
+      <a class="art" href="./column/hubspot-teichaku/"><span class="kw">HubSpot 定着しない</span><b>HubSpotが定着しない5つの理由と、営業会議で使われるCRM運用のつくり方</b><span class="more">記事を読む →</span></a>
+      <a class="art" href="./column/teleapo-naiseika/"><span class="kw">テレアポ代行 内製化</span><b>テレアポ代行は意味ない？インサイドセールスを内製化すべき会社の判断基準と移行手順</b><span class="more">記事を読む →</span></a>
+    </div>
+    <p class="lead" style="margin-top:24px"><a href="./column/" class="hl" style="font-weight:700">コラム一覧を見る →</a></p>
   </div>
 </section>
 
@@ -1081,12 +1171,12 @@ footer .wrap{padding-block:32px;display:flex;flex-wrap:wrap;justify-content:spac
   <div class="wrap">
     <div class="cta-box">
       <div>
-        <h2>まずは45分の無料相談から。</h2>
-        <p>3分ほどの事前ヒアリングにお答えいただくと、そのまま日程を選べます。いただいた内容をもとに「何を・どこまでできるか」を整理して、前日までにお送りします。</p>
+        <h2>まずは45分の「営業組織ボトルネック無料診断」から。</h2>
+        <p>現状の体制とCRMの運用から、営業の詰まりポイントを整理する無料診断です。3分ほどの事前ヒアリングにお答えいただくと、そのまま日程を選べます。いただいた内容をもとに、詰まっている箇所の仮説を前日までにお送りします。</p>
         <div class="flow">
           <div><b>① 事前ヒアリング</b>下のフォームで、いまの状況を伺います</div>
           <div><b>② 日程を選ぶ</b>送信後に表示されるカレンダーから選べます</div>
-          <div><b>③ 無料相談（45分）</b>Google Meetで、進め方とプランをご提案します</div>
+          <div><b>③ 無料診断（45分）</b>Google Meetで、詰まりポイントと進め方をお伝えします</div>
         </div>
         <div class="contact"><span>info@oyakotoapp.com</span><span>070-9187-8116</span></div>
       </div>
@@ -1148,12 +1238,12 @@ footer .wrap{padding-block:32px;display:flex;flex-wrap:wrap;justify-content:spac
 <footer>
   <div class="wrap">
     <p>スタサポ（スタートアップ・ベンチャーサポート）　運営：<a href="/">一般社団法人みらい設計</a></p>
-    <p><a href="./column/">コラム</a>　<a href="./column/eigyo-daikou-seika-denai/">営業代行で成果が出ない理由</a>　<a href="./column/eigyo-consul-daikou-chigai/">営業コンサル・営業代行・伴走支援の違い</a>　<a href="./column/eigyo-manager-saiyou-dekinai/">営業マネージャーが採用できないとき</a>　<a href="./column/50-wall-sales/">50人の壁を突破する営業組織再設計</a>　<a href="./column/coo-cost/">COO・営業部長採用の損益分岐</a>　<a href="./column/sales-reform-case/">営業組織の立て直し事例</a>　<a href="./column/shagai-coo-hiyou.html">社外COOの費用と選び方</a>　<a href="./column/coo-saiyou-dekinai.html">右腕人材が採用できないとき</a>　<a href="./column/jigyou-keikaku-kpi.html">事業計画とKPIの作り方</a>　<a href="./column/gyoumu-manual-gaichu.html">業務のマニュアル化と外注</a>　<a href="./column/the-model.html">The Modelとは</a>　<a href="./column/inside-sales-towa.html">インサイドセールスとは</a>　<a href="./column/kpi-tree.html">KPIツリーとは</a>　<a href="./column/eigyo-soshiki-tsukurikata.html">営業組織の作り方</a>　<a href="./column/eigyo-sekininsha-saiyou-hiyou.html">営業責任者の採用コスト</a>　<a href="./column/inside-sales-tachiage.html">インサイドセールスの立ち上げ方</a></p>
+    <p><a href="./column/">コラム</a>　<a href="./column/playing-manager-genkai/">プレイングマネージャーの限界</a>　<a href="./column/hubspot-teichaku/">HubSpotが定着しない理由</a>　<a href="./column/teleapo-naiseika/">テレアポ代行と内製化</a>　<a href="./column/eigyo-daikou-seika-denai/">営業代行で成果が出ない理由</a>　<a href="./column/eigyo-consul-daikou-chigai/">営業コンサル・営業代行・伴走支援の違い</a>　<a href="./column/eigyo-manager-saiyou-dekinai/">営業マネージャーが採用できないとき</a>　<a href="./column/50-wall-sales/">50人の壁を突破する営業組織再設計</a>　<a href="./column/coo-cost/">COO・営業部長採用の損益分岐</a>　<a href="./column/sales-reform-case/">営業組織の立て直し事例</a>　<a href="./column/shagai-coo-hiyou.html">社外COOの費用と選び方</a>　<a href="./column/coo-saiyou-dekinai.html">右腕人材が採用できないとき</a>　<a href="./column/jigyou-keikaku-kpi.html">事業計画とKPIの作り方</a>　<a href="./column/gyoumu-manual-gaichu.html">業務のマニュアル化と外注</a>　<a href="./column/the-model.html">The Modelとは</a>　<a href="./column/inside-sales-towa.html">インサイドセールスとは</a>　<a href="./column/kpi-tree.html">KPIツリーとは</a>　<a href="./column/eigyo-soshiki-tsukurikata.html">営業組織の作り方</a>　<a href="./column/eigyo-sekininsha-saiyou-hiyou.html">営業責任者の採用コスト</a>　<a href="./column/inside-sales-tachiage.html">インサイドセールスの立ち上げ方</a></p>
     <p>〒150-0044 東京都渋谷区円山町5-5</p>
   </div>
 </footer>
 
-<div class="mbar"><a class="btn btn-sun" href="#contact">無料相談（45分）を申し込む →</a></div>
+<div class="mbar"><a class="btn btn-sun" href="#contact">営業組織ボトルネック無料診断（45分）を申し込む →</a></div>
 
 <script>
 /* 事前ヒアリング → 送信後にTimeRexを表示 */

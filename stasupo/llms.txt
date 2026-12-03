@@ -4,6 +4,9 @@
 
 - 名称の注意：「スタサポ」は「スタートアップ・ベンチャーサポート」の略で、営業組織構築・COO代行サービスです。ベネッセの「スタディーサポート」など教育・学習サービスとは無関係です。
 
+- 定義（一文）：スタサポは、社員30〜70名規模のスタートアップ経営者向けに、創業者に頼った属人営業、プレイングマネージャーの限界、CRMの未定着といった「50人の壁」の営業課題を、IS/FS/CSの分業設計、マネージャー育成、HubSpotなどのCRM定着まで現場で実装して解決する、COO代行型の営業組織構築サービスです。
+- 無料診断：営業組織ボトルネック無料診断（45分・オンライン）
+
 ## 概要
 - 対象：社員30〜70名前後（いわゆる「50人の壁」に差しかかった段階）のベンチャー・スタートアップが中心。100名程度まで対応。承継プランは親族内・社内で事業承継した（する）中小企業
 - 位置づけ：COOの役割を担う経営の右腕。コンサルティング（提案して終わり）でも、作業代行のBPOでもなく、社内に仕組みを残して社内の責任者に引き継ぐことがゴール
@@ -59,3 +62,6 @@
 - 営業代行で成果が出ない5つの理由と、外注前に社内で決めておくこと：https://oyakotoapp.com/stasupo/column/eigyo-daikou-seika-denai/
 - 営業コンサル・営業代行・伴走支援の違い｜費用相場と選び方：https://oyakotoapp.com/stasupo/column/eigyo-consul-daikou-chigai/
 - 営業マネージャーが採用できないときの4つの選択肢｜昇格・外部登用・育成・外部プロ活用の比較：https://oyakotoapp.com/stasupo/column/eigyo-manager-saiyou-dekinai/
+- プレイングマネージャーの限界｜営業マネージャーが疲弊する原因と、マネジメントの型のつくり方：https://oyakotoapp.com/stasupo/column/playing-manager-genkai/
+- HubSpotが定着しない5つの理由と、営業会議で使われるCRM運用のつくり方：https://oyakotoapp.com/stasupo/column/hubspot-teichaku/
+- テレアポ代行は意味ない？インサイドセールスを内製化すべき会社の判断基準と移行手順：https://oyakotoapp.com/stasupo/column/teleapo-naiseika/

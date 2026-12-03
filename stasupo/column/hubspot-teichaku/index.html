@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#081038">
+<title>HubSpotが定着しない5つの理由と、営業会議で使われるCRM運用のつくり方｜スタサポ</title>
+<meta name="description" content="HubSpotやSFAを入れたのに入力されず、予実やパイプラインがブラックボックスになっている。CRMが定着しない5つの理由と、最小限の入力項目とフェーズ定義、営業会議をCRMの画面だけで回す運用、導入から3か月のロードマップを解説します。">
+<link rel="canonical" href="https://oyakotoapp.com/stasupo/column/hubspot-teichaku/">
+<meta property="og:type" content="article"><meta property="og:site_name" content="スタサポ"><meta property="og:title" content="HubSpotが定着しない5つの理由と、営業会議で使われるCRM運用のつくり方"><meta property="og:description" content="HubSpotやSFAを入れたのに入力されず、予実やパイプラインがブラックボックスになっている。CRMが定着しない5つの理由と、最小限の入力項目とフェーズ定義、営業会議をCRMの画面だけで回す運用、導入から3か月のロードマップを解説します。"><meta property="og:url" content="https://oyakotoapp.com/stasupo/column/hubspot-teichaku/"><meta property="og:image" content="https://oyakotoapp.com/stasupo/ogp.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&display=swap">
+<style>
+:root{--night:#081038;--blue:#2747F5;--glow:#6F8BFF;--sun:#FFD23F;--paper:#F3F4F8;--ink:#0D1117;--sub:#4A5160;--line:#D9DCE6;--on:#E6EAFF;--on2:#AEB7E6}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font-family:'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif;font-size:16.5px;line-height:1.95;-webkit-font-smoothing:antialiased}
+a{color:var(--blue)}header.top{background:var(--night);position:sticky;top:0;z-index:10}
+.top .in{max-width:1080px;margin:0 auto;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.logo{color:#fff;text-decoration:none;font-weight:900;font-size:20px}.logo small{font-size:11px;color:var(--on2);letter-spacing:.18em;margin-left:8px;font-weight:700}
+.cta-s{background:var(--sun);color:var(--ink);text-decoration:none;font-weight:900;border-radius:999px;padding:9px 18px;font-size:14px;white-space:nowrap}
+.hero{background:var(--night);color:var(--on);padding:56px 20px 48px}.hero .in{max-width:780px;margin:0 auto}
+.crumb{font-size:13px;color:var(--on2)}.crumb a{color:var(--on2)}
+.hero h1{font-size:clamp(26px,4.4vw,38px);line-height:1.4;margin:14px 0 12px;font-weight:900;word-break:auto-phrase}
+.hero p{color:var(--on2);margin:0}.meta{font-size:13px;margin-top:14px!important}
+main{max-width:780px;margin:0 auto;padding:40px 20px 24px}
+main h2{font-size:24px;line-height:1.5;margin:48px 0 14px;padding-left:14px;border-left:5px solid var(--blue)}
+main h3{font-size:19px;margin:28px 0 8px}
+main p{margin:0 0 16px}main ul,main ol{padding-left:1.4em;margin:0 0 16px}main li{margin-bottom:6px}
+.toc{background:var(--paper);border-radius:14px;padding:18px 22px;margin:8px 0 24px}.toc b{display:block;margin-bottom:6px}
+.box{border:1.5px solid var(--line);border-radius:14px;padding:18px 22px;margin:20px 0}
+.box.sun{background:#FFF8DB;border-color:#F0D98A}
+table{width:100%;border-collapse:collapse;margin:8px 0 20px;font-size:15px}th,td{border-bottom:1px solid var(--line);padding:10px 8px;text-align:left;vertical-align:top}th{background:var(--paper)}
+.cta{background:var(--sun);border-radius:20px;padding:28px 26px;margin:44px 0 12px}.cta h2{border:0;padding:0;margin:0 0 8px;font-size:22px}
+.cta a.btn{display:inline-block;margin-top:10px;background:var(--ink);color:var(--sun);text-decoration:none;font-weight:900;border-radius:999px;padding:13px 24px}
+.rel{margin:36px 0 0}.rel a{display:block;padding:12px 0;border-bottom:1px solid var(--line);text-decoration:none;font-weight:700}
+footer{background:var(--night);color:var(--on2);font-size:13px;margin-top:56px}footer .in{max-width:1080px;margin:0 auto;padding:28px 20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}footer a{color:var(--on2)}
+@media(max-width:640px){body{font-size:15.5px}main h2{font-size:21px}.logo small{display:none}}
+
+/* AIO: 見出し直下の1文要約 */
+.ans{font-weight:700;margin:0 0 12px;line-height:1.8}
+</style>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "HubSpotが定着しない5つの理由と、営業会議で使われるCRM運用のつくり方", "description": "HubSpotやSFAを入れたのに入力されず、予実やパイプラインがブラックボックスになっている。CRMが定着しない5つの理由と、最小限の入力項目とフェーズ定義、営業会議をCRMの画面だけで回す運用、導入から3か月のロードマップを解説します。", "author": {"@type": "Person", "name": "物部 平", "jobTitle": "スタサポ 事業責任者"}, "publisher": {"@type": "Organization", "name": "一般社団法人みらい設計"}, "datePublished": "2026-12-03", "dateModified": "2026-12-03", "mainEntityOfPage": "https://oyakotoapp.com/stasupo/column/hubspot-teichaku/", "image": "https://oyakotoapp.com/stasupo/ogp.png"}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "HubSpotが定着しないのはなぜですか？", "acceptedAnswer": {"@type": "Answer", "text": "多くの場合、入力した情報が会議や判断に使われていないことが原因です。入力項目を絞り、週次の営業会議をCRMの画面だけで進める運用にすると、入力が会議の準備になり、定着しやすくなります。"}}, {"@type": "Question", "name": "CRMの入力項目は何から始めればいいですか？", "acceptedAnswer": {"@type": "Answer", "text": "最初はフェーズ、金額、次のアクションと期日の3つで十分です。会議で必要になった項目だけを、後から足していくのがおすすめです。"}}, {"@type": "Question", "name": "CRMの定着支援を外部に頼めますか？", "acceptedAnswer": {"@type": "Answer", "text": "頼めます。スタサポは項目とフェーズの設計から、週次会議での使い方、ダッシュボードづくりまで、現場に入って一緒に進め、社内の担当者に引き継ぎます。"}}]}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "スタサポ", "item": "https://oyakotoapp.com/stasupo/"}, {"@type": "ListItem", "position": 2, "name": "コラム", "item": "https://oyakotoapp.com/stasupo/column/"}, {"@type": "ListItem", "position": 3, "name": "HubSpotが定着しない5つの理由と、営業会議で使われるCRM運用のつくり方", "item": "https://oyakotoapp.com/stasupo/column/hubspot-teichaku/"}]}]</script>
+</head><body>
+<header class="top"><div class="in"><a class="logo" href="/stasupo/">スタサポ<small>STARTUP &amp; VENTURE SUPPORT</small></a><a class="cta-s" href="/stasupo/#contact">無料相談（45分）</a></div></header>
+<div class="hero"><div class="in"><p class="crumb"><a href="/stasupo/">スタサポ</a> ／ <a href="/stasupo/column/">コラム</a></p><h1>HubSpotが定着しない5つの理由と、営業会議で使われるCRM運用のつくり方</h1><p>「HubSpotを入れたのに誰も入力しない」「結局Excelで予実を管理している」。社員が30名を超えたベンチャーでよく聞く悩みです。CRMが定着しない原因は、ツールではなく運用の設計にあります。この記事では、定着しない理由と、営業会議で使われ続けるCRM運用のつくり方を解説します。</p><p class="meta">執筆：スタサポ 事業責任者 物部 平 ｜ 2026年12月3日</p></div></div>
+<main>
+<div class="toc"><b>この記事でわかること</b><ul><li>HubSpotが定着しない5つの理由</li><li>最小限の入力項目とフェーズの定義</li><li>営業会議をCRMの画面だけで回す</li><li>導入から3か月のロードマップ</li></ul></div>
+<h2>HubSpotが定着しない5つの理由</h2>
+<p class="ans">CRMが定着しない原因の多くはツールの機能ではなく、入力した情報が使われない運用の設計にあります。</p>
+<h3>理由1：入力が目的になっている</h3>
+<p class="ans">入力しても会議や判断に使われないと、現場にとってCRMは手間が増えるだけの道具になってしまいます。</p>
+<p>入力の目的が「管理のため」だと、現場には見返りがありません。入力した情報が、自分の案件の相談や打ち手の決定に使われて初めて、入力する理由が生まれます。</p>
+<h3>理由2：入力項目が多すぎる</h3>
+<p class="ans">導入時に項目を欲張ると入力の負担が大きくなり、空欄だらけのデータが残るだけになりがちです。</p>
+<p>最初に必要なのは、フェーズ・金額・次のアクションと期日くらいです。項目は、会議で必要になったときに足していけば十分です。</p>
+<h3>理由3：フェーズの定義が人によって違う</h3>
+<p class="ans">「商談化」「提案済み」の基準が人によって違うと、パイプラインの数字が信用されなくなります。</p>
+<p>数字が信用されないと、社長は担当者に直接状況を聞くようになり、CRMはさらに使われなくなります。フェーズごとに「何が起きたら次に進めるか」を言葉で決めておきます。</p>
+<h3>理由4：社長が別ルートで状況を聞く</h3>
+<p class="ans">社長がCRMを見ずにチャットや口頭で状況を聞くと、現場はCRMを更新する理由を失います。</p>
+<p>社長自身がCRMのダッシュボードを見て質問することが、いちばん効く定着策です。</p>
+<h3>理由5：運用の持ち主がいない</h3>
+<p class="ans">CRMの設定や項目の見直しを担当する人がいないと、導入時の設定のまま使われなくなっていきます。</p>
+<p>営業マネージャーか営業企画の担当者を「CRMの持ち主」に決め、月に1回、項目と画面を見直す時間をとります。</p>
+<h2>最小限の入力項目とフェーズの定義</h2>
+<p class="ans">最初の入力項目はフェーズ・金額・次のアクションの3つに絞り、各フェーズに進む条件を言葉で決めます。</p>
+<table><tr><th>フェーズ</th><th>このフェーズに進む条件（例）</th></tr><tr><td>アポ獲得</td><td>決裁に関わる人と、日時が決まった</td></tr><tr><td>課題確認</td><td>相手の課題と、検討時期を聞き取れた</td></tr><tr><td>提案</td><td>見積もりと提案書を渡した</td></tr><tr><td>最終調整</td><td>決裁者の前向きな意思を確認できた</td></tr><tr><td>受注／失注</td><td>契約書を受領した／失注理由を記録した</td></tr></table>
+<p>条件は自社の商談に合わせて変えてください。大切なのは、誰が入力しても同じ基準になることです。</p>
+<h2>営業会議をCRMの画面だけで回す</h2>
+<p class="ans">週次の営業会議を、資料をつくらずCRMのダッシュボードだけで進めることが、定着のいちばんの近道です。</p>
+<ul><li><strong>会議用の資料をつくらない</strong>：CRMに入っていない案件は、会議で話題にしません。</li><li><strong>見る画面を決める</strong>：フェーズ別の案件数と金額、先週から動いていない案件、今月の受注見込みの3つの画面で足ります。</li><li><strong>会議の最後に入力を直す</strong>：会議で決まった次のアクションと期日を、その場でCRMに入れます。</li></ul>
+<p>会議の進め方の型は<a href="/stasupo/column/playing-manager-genkai/">プレイングマネージャーの限界</a>で解説しています。</p>
+<h2>導入から3か月のロードマップ</h2>
+<p class="ans">1か月目に項目とフェーズを決め、2か月目に会議で使い始め、3か月目にダッシュボードで予実を見る順に進めます。</p>
+<table><tr><th>時期</th><th>やること</th><th>残るもの</th></tr><tr><td>1か月目</td><td>入力項目とフェーズ定義を決め、既存の案件を移す</td><td>フェーズ定義表、最小限の入力ルール</td></tr><tr><td>2か月目</td><td>週次会議をCRM画面だけで回し始める</td><td>会議用のダッシュボード、会議の型</td></tr><tr><td>3か月目</td><td>予実とパイプラインをダッシュボードで見る</td><td>予実ダッシュボード、項目の見直しルール</td></tr></table>
+<div class="box sun"><b>ポイント</b><br>CRMは「入力させる道具」ではなく「会議で使う道具」です。項目を絞り、フェーズの基準を揃え、会議を画面だけで回せば、入力は自然と習慣になります。</div>
+
+<h2>よくある質問</h2>
+<p class="ans">HubSpotなどのCRMが定着しないときの対処について、よくいただく質問に答えます。</p>
+<h3>Q. HubSpotが定着しないのはなぜですか？</h3><p>多くの場合、入力した情報が会議や判断に使われていないことが原因です。入力項目を絞り、週次の営業会議をCRMの画面だけで進める運用にすると、入力が会議の準備になり、定着しやすくなります。</p><h3>Q. CRMの入力項目は何から始めればいいですか？</h3><p>最初はフェーズ、金額、次のアクションと期日の3つで十分です。会議で必要になった項目だけを、後から足していくのがおすすめです。</p><h3>Q. CRMの定着支援を外部に頼めますか？</h3><p>頼めます。スタサポは項目とフェーズの設計から、週次会議での使い方、ダッシュボードづくりまで、現場に入って一緒に進め、社内の担当者に引き継ぎます。</p>
+<div class="cta"><h2>営業代行ではなく、自社で売れる営業組織をつくる</h2>
+<p class="ans">スタサポは、社長の右腕として営業組織の立ち上げから自走まで現場で伴走するCOO支援です。</p>
+<p>営業組織構築・COO支援のスタサポは、KPI設計、インサイドセールスからフィールドセールスまでの分業、CRMの設計と定着、マネージャーへの引き継ぎまで、社員30〜70名を中心としたベンチャーの現場に入って実装します。月額45万円（税別）、3か月ごとの更新。初回商談から7日以内のお申し込みで、初回3か月は月額30万円です。</p><a class="btn" href="/stasupo/">スタサポのサービス内容を見る →</a><p style="margin:12px 0 0;font-size:14px"><a href="/stasupo/#contact" style="color:#0D1117;font-weight:700">45分の無料相談を申し込む</a></p></div>
+<div class="rel"><b>あわせて読みたい</b><a href="/stasupo/column/playing-manager-genkai/">プレイングマネージャーの限界｜マネジメントの型のつくり方</a><a href="/stasupo/column/kpi-tree.html">KPIツリーとは？重要性と作り方、よくある失敗</a><a href="/stasupo/column/50-wall-sales/">社員50人の壁を突破するスタートアップの営業組織再設計</a><a href="/stasupo/">営業組織構築・COO支援のスタサポ（サービス内容）</a></div>
+</main>
+<footer><div class="in"><span>スタサポ（スタートアップ・ベンチャーサポート） 運営：<a href="/">一般社団法人みらい設計</a></span><span>info@oyakotoapp.com</span></div></footer>
+</body></html>
