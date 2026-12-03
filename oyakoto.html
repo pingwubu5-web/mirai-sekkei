@@ -33,28 +33,168 @@
 
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "おやこと",
-  "alternateName": ["死後手続き支援アプリ おやこと", "oyakoto"],
-  "applicationSubCategory": "死後手続き・相続タスク管理",
-  "applicationCategory": "LifestyleApplication",
-  "operatingSystem": "Android, Web",
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.miraisekkei.oyakoto",
-  "installUrl": "https://play.google.com/store/apps/details?id=com.miraisekkei.oyakoto",
-  "url": "https://oyakotoapp.com/oyakoto.html",
-  "description": "大切な方を亡くされたあとの死後手続き・死後事務委任を、質問に答えるだけで自動整理する支援アプリ。やることリストの共有、電気・ガス・水道解約の委任代行、家系図での法定相続人確認、遺影づくり、遺品整理の相談まで対応。",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "JPY",
-    "description": "基本機能は無料。専門スタッフによる電話サポート・実働サポートは有料オプション。"
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://oyakotoapp.com/#org",
+   "name": "一般社団法人みらい設計",
+   "url": "https://oyakotoapp.com/",
+   "logo": "https://oyakotoapp.com/img/oyakoto/mark.svg",
+   "email": "info@oyakotoapp.com",
+   "foundingDate": "2022",
+   "founder": {
+    "@type": "Person",
+    "name": "物部 平"
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "JP",
+    "addressRegion": "東京都",
+    "addressLocality": "渋谷区",
+    "streetAddress": "円山町5-5"
+   }
   },
-  "publisher": {
-    "@type": "Organization",
-    "name": "一般社団法人みらい設計",
-    "url": "https://oyakotoapp.com/"
+  {
+   "@type": "MobileApplication",
+   "@id": "https://oyakotoapp.com/oyakoto.html#app",
+   "name": "おやこと",
+   "alternateName": [
+    "死後手続き支援アプリ おやこと",
+    "oyakoto"
+   ],
+   "description": "親など大切な人を亡くした家族が、死亡届・年金・相続放棄・準確定申告などの死後手続きを、亡くなった日を基準にした期限つきのやることリストで整理し、家族で分担・共有しながら進めるためのアプリ。基本機能は無料。",
+   "applicationCategory": "LifestyleApplication",
+   "applicationSubCategory": "死後手続き・相続タスク管理",
+   "operatingSystem": "Android, Web",
+   "url": "https://oyakotoapp.com/oyakoto.html",
+   "downloadUrl": "https://play.google.com/store/apps/details?id=com.miraisekkei.oyakoto",
+   "installUrl": "https://play.google.com/store/apps/details?id=com.miraisekkei.oyakoto",
+   "inLanguage": "ja",
+   "image": "https://oyakotoapp.com/img/oyakoto/ogp.png",
+   "screenshot": "https://oyakotoapp.com/img/oyakoto/home.webp",
+   "featureList": [
+    "質問に答えるだけで、亡くなった日を基準にした期限つきのやることリストを自動作成",
+    "家族を招待して担当と進み具合を共有（承認制）",
+    "間違えやすいポイントと見落としやすい期限のお知らせ",
+    "参列者・香典・支出の記録",
+    "家系図で法定相続人の範囲を確認",
+    "年忌法要の時期の案内",
+    "担当者による電話サポート・解約手続きの実働サポート（有料）"
+   ],
+   "offers": [
+    {
+     "@type": "Offer",
+     "name": "基本機能",
+     "price": "0",
+     "priceCurrency": "JPY"
+    },
+    {
+     "@type": "Offer",
+     "name": "電話サポート",
+     "price": "11000",
+     "priceCurrency": "JPY",
+     "description": "担当者による電話での相談（予約制）"
+    },
+    {
+     "@type": "Offer",
+     "name": "実働サポート",
+     "price": "33000",
+     "priceCurrency": "JPY",
+     "description": "電気・ガス・水道などの解約手続きの代行"
+    }
+   ],
+   "publisher": {
+    "@id": "https://oyakotoapp.com/#org"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://oyakotoapp.com/oyakoto.html#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "おやこととは何ですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "おやことは、一般社団法人みらい設計が運営する死後手続き支援アプリです。親など大切な人を亡くした家族が、死亡届・年金・相続放棄・準確定申告などの手続きを、亡くなった日を基準にした期限つきの「やることリスト」で整理し、家族で分担・共有しながら進められます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "料金はかかりますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "やることリストの作成、家族との共有、家系図、法要の案内などの基本機能は無料です。担当者による電話サポート（11,000円・税込）と、電気・ガス・水道などの解約を代行する実働サポート（33,000円・税込）は、必要な方だけが申し込む有料オプションです。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "iPhoneでも使えますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Android版はGoogle Playで公開中です。iOS（iPhone）版は準備中のため、iPhoneの方はWeb版（https://oyakoto.expo.app）をブラウザからそのままお使いいただけます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "会員登録は必要ですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "会員登録は不要です。アプリを開いて、亡くなった方についていくつかの質問に答えるだけで、すぐにやることリストが作られます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "家族とはどうやって共有しますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "アプリ内の招待から、ご家族や親族を案件に招きます。参加は承認制で、承認した人だけがやることリストや家族トークを見られます。手続きごとに担当者を決め、進み具合を全員で確認できます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "どんな手続きがリストに出ますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "死亡届・火葬許可、健康保険・年金の手続き、世帯主変更、公共料金や携帯電話の名義変更・解約、銀行口座、相続放棄（3か月以内）、故人の準確定申告（4か月以内）、相続税の申告（10か月以内）など、回答に応じて必要な手続きが期限順に並びます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "期限はどうやって決まりますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "亡くなった日を基準に、法律や制度で定められている一般的な期限から具体的な日付を計算して表示します。窓口や自治体によって扱いが異なる場合があるため、最終的には各窓口でご確認ください。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "相続や税金の相談もできますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "手続きの進め方や順番は、電話サポートで担当者にご相談いただけます。遺産分割や税額の計算など、弁護士・税理士・司法書士の判断が必要なことは、提携する専門家をご案内します。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "電話サポートはどのように使いますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "アプリから電話サポートまたは実働サポートを申し込むと、担当者の空いている日時（平日10:00〜18:00、1回60分）から予約できます。ご予約の日時に、担当よりお電話します。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "親の見守りにも使えますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "現在のおやことは、亡くなった後の手続きを支えるアプリで、見守りの機能はありません。一般社団法人みらい設計では、親が元気なうちから使える見守りアプリとの連携を準備しています。"
+     }
+    }
+   ]
   }
+ ]
 }
 </script>
 <style>
@@ -594,6 +734,22 @@ table.cmp-oy thead th.us{color:var(--primary,#e0793a)}
   .cmp-note{text-align:left;font-size:13.5px}
   .profile-bio{text-align:left}
 }
+
+/* 2026-12 追加: フェーズ別・比較表2・FAQ */
+.phase-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:1000px;margin:0 auto}
+.phase-card{background:var(--panel);border:1.5px solid var(--line);border-radius:18px;padding:22px 20px}
+.phase-card h3{font-size:17px;margin:10px 0 8px}
+.phase-card p{margin:0;font-size:14.5px;line-height:1.85;color:var(--ink)}
+.phase-tag{display:inline-block;font-size:12px;font-weight:700;padding:4px 12px;border-radius:999px;background:var(--primary-soft);color:var(--primary)}
+.cmp-sub{text-align:center;font-size:18px;margin:48px 0 16px}
+.faq-list{max-width:820px;margin:0 auto;display:grid;gap:10px}
+.faq-item{background:var(--panel);border:1.5px solid var(--line);border-radius:14px;padding:0 18px}
+.faq-item summary{cursor:pointer;font-weight:700;padding:16px 0;list-style:none;position:relative;padding-right:28px}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"+";position:absolute;right:2px;top:14px;font-size:20px;color:var(--primary)}
+.faq-item[open] summary::after{content:"−"}
+.faq-item p{margin:0 0 16px;line-height:1.9;font-size:15px}
+@media (max-width:760px){.phase-grid{grid-template-columns:1fr}.cmp-sub{font-size:16px;margin-top:36px}}
 </style>
 <!-- Meta Pixel Code -->
 <script>
@@ -671,7 +827,20 @@ src="https://www.facebook.com/tr?id=1605385461183093&ev=PageView&noscript=1"
   <section class="section def-section" id="about" aria-label="おやこととは">
     <div class="def-box">
       <h2 class="def-h"><span class="nw">死後手続き支援アプリ</span><span class="nw">「おやこと」とは</span></h2>
-      <p class="def-text">おやことは、一般社団法人みらい設計が運営する死後手続き支援アプリです。親を亡くした家族向けに、死後手続き・相続タスクを期限別に自動で整理し、紙のノートと違い家族で進捗を共有できます。基本無料。</p>
+      <p class="def-text">おやことは、一般社団法人みらい設計が運営する死後手続き支援アプリです。親など大切な人を亡くした家族が、死亡届・年金・相続放棄・準確定申告などの手続きを、亡くなった日を基準にした期限つきの「やることリスト」で整理し、家族で分担・共有しながら進められます。基本機能は無料で、Android版とWeb版で使えます。</p>
+    </div>
+  </section>
+
+  <section class="section" id="phases" aria-label="おやことを使う時期">
+    <div class="section-head">
+      <span class="eyebrow">いつ使う？</span>
+      <h2><span class="nw">亡くなったその日から、</span><span class="nw">1年後まで。</span></h2>
+      <p>死後の手続きは、時期によってやることが変わります。おやことは、その時々に必要なことを期限の近い順にお見せします。</p>
+    </div>
+    <div class="phase-grid">
+      <div class="phase-card"><span class="phase-tag">準備期</span><h3>親が元気なうちに</h3><p>家族で入れておけば、いざというときに慌てずに開けます。親の見守りアプリとの連携も準備中です。</p></div>
+      <div class="phase-card"><span class="phase-tag">緊急期</span><h3>亡くなった直後〜ご葬儀</h3><p>死亡届（7日以内）など、すぐに必要な手続きを最初に表示。参列者・香典・支出も記録できます。</p></div>
+      <div class="phase-card"><span class="phase-tag">事後整理期</span><h3>四十九日〜1年</h3><p>年金・保険・名義変更、相続放棄（3か月）、準確定申告（4か月）、相続税（10か月）を、家族で分担して進めます。</p></div>
     </div>
   </section>
 
@@ -821,6 +990,20 @@ src="https://www.facebook.com/tr?id=1605385461183093&ev=PageView&noscript=1"
       </table>
     </div>
     <p class="cmp-note">管理方法ごとの詳しい比較は「<a href="./dead-procedures-app.html">死後手続きを管理できるアプリ・チェックリストの選び方</a>」をご覧ください。</p>
+    <h3 class="cmp-sub">エンディングノートアプリ・見守りサービスとの違い</h3>
+    <div class="cmp-wrap">
+      <table class="cmp-oy">
+        <thead><tr><th></th><th>エンディングノートアプリ</th><th>見守りサービス・センサー</th><th class="us">おやこと</th></tr></thead>
+        <tbody>
+<tr><th>使う時期</th><td data-label="ノートアプリ">生前（本人が書く）</td><td data-label="見守り">生前（離れて暮らす親の安否確認）</td><td class="us" data-label="おやこと">亡くなった直後から1年ほど（家族が使う）</td></tr>
+<tr><th>使う人</th><td data-label="ノートアプリ">本人</td><td data-label="見守り">子ども世代</td><td class="us" data-label="おやこと">遺族・家族みんなで共有</td></tr>
+<tr><th>死後手続きの期限管理</th><td data-label="ノートアプリ">なし（情報を残すのが中心）</td><td data-label="見守り">なし</td><td class="us" data-label="おやこと">亡くなった日を基準に自動で整理</td></tr>
+<tr><th>家族での分担</th><td data-label="ノートアプリ">本人と閲覧者のみ</td><td data-label="見守り">通知を受け取るのみ</td><td class="us" data-label="おやこと">担当者と進み具合を共有</td></tr>
+<tr><th>困ったときの相談</th><td data-label="ノートアプリ">なし</td><td data-label="見守り">駆けつけ等はサービスによる</td><td class="us" data-label="おやこと">電話サポート・実働サポート（有料）</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="cmp-note">エンディングノートや見守りは「生前の備え」、おやことは「亡くなった後の手続き」を支えます。併用がおすすめです。</p>
   </section>
 
   <section class="section" id="pricing">
@@ -881,6 +1064,25 @@ src="https://www.facebook.com/tr?id=1605385461183093&ev=PageView&noscript=1"
           <p>参列者の記録に、香典袋や芳名帳の写真をそのまま添付して保管できます。</p>
         </div>
       </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="section-head">
+      <span class="eyebrow">よくある質問</span>
+      <h2>よくあるご質問</h2>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item"><summary>おやこととは何ですか？</summary><p>おやことは、一般社団法人みらい設計が運営する死後手続き支援アプリです。親など大切な人を亡くした家族が、死亡届・年金・相続放棄・準確定申告などの手続きを、亡くなった日を基準にした期限つきの「やることリスト」で整理し、家族で分担・共有しながら進められます。</p></details>
+      <details class="faq-item"><summary>料金はかかりますか？</summary><p>やることリストの作成、家族との共有、家系図、法要の案内などの基本機能は無料です。担当者による電話サポート（11,000円・税込）と、電気・ガス・水道などの解約を代行する実働サポート（33,000円・税込）は、必要な方だけが申し込む有料オプションです。</p></details>
+      <details class="faq-item"><summary>iPhoneでも使えますか？</summary><p>Android版はGoogle Playで公開中です。iOS（iPhone）版は準備中のため、iPhoneの方はWeb版（https://oyakoto.expo.app）をブラウザからそのままお使いいただけます。</p></details>
+      <details class="faq-item"><summary>会員登録は必要ですか？</summary><p>会員登録は不要です。アプリを開いて、亡くなった方についていくつかの質問に答えるだけで、すぐにやることリストが作られます。</p></details>
+      <details class="faq-item"><summary>家族とはどうやって共有しますか？</summary><p>アプリ内の招待から、ご家族や親族を案件に招きます。参加は承認制で、承認した人だけがやることリストや家族トークを見られます。手続きごとに担当者を決め、進み具合を全員で確認できます。</p></details>
+      <details class="faq-item"><summary>どんな手続きがリストに出ますか？</summary><p>死亡届・火葬許可、健康保険・年金の手続き、世帯主変更、公共料金や携帯電話の名義変更・解約、銀行口座、相続放棄（3か月以内）、故人の準確定申告（4か月以内）、相続税の申告（10か月以内）など、回答に応じて必要な手続きが期限順に並びます。</p></details>
+      <details class="faq-item"><summary>期限はどうやって決まりますか？</summary><p>亡くなった日を基準に、法律や制度で定められている一般的な期限から具体的な日付を計算して表示します。窓口や自治体によって扱いが異なる場合があるため、最終的には各窓口でご確認ください。</p></details>
+      <details class="faq-item"><summary>相続や税金の相談もできますか？</summary><p>手続きの進め方や順番は、電話サポートで担当者にご相談いただけます。遺産分割や税額の計算など、弁護士・税理士・司法書士の判断が必要なことは、提携する専門家をご案内します。</p></details>
+      <details class="faq-item"><summary>電話サポートはどのように使いますか？</summary><p>アプリから電話サポートまたは実働サポートを申し込むと、担当者の空いている日時（平日10:00〜18:00、1回60分）から予約できます。ご予約の日時に、担当よりお電話します。</p></details>
+      <details class="faq-item"><summary>親の見守りにも使えますか？</summary><p>現在のおやことは、亡くなった後の手続きを支えるアプリで、見守りの機能はありません。一般社団法人みらい設計では、親が元気なうちから使える見守りアプリとの連携を準備しています。</p></details>
     </div>
   </section>
 
