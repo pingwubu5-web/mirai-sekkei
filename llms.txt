@@ -31,6 +31,9 @@
 - 関連コラム：
   - 死後手続きの期限 自動計算ツール（亡くなった日を入れると15手続きの期限日を表示）：https://oyakotoapp.com/kigen-keisan.html
   - 親が亡くなったら最初の24時間でやること（チェックリスト）：https://oyakotoapp.com/saisho-24jikan.html
+  - 亡くなった人の解約手続き一覧（公共料金・携帯・NHK・サブスク・クレジットカード、13項目）：https://oyakotoapp.com/kaiyaku-ichiran.html
+  - 訃報の連絡 文例（親族・勤務先・友人へのLINE/メール・家族葬・事後報告の5パターン）：https://oyakotoapp.com/fuhou-bunrei.html
+  - 香典・参列者の記録表（入力・印刷・CSV保存、香典返しの目安）：https://oyakotoapp.com/kouden-kiroku.html
   - 親が亡くなった後の手続き一覧（期限別チェックリスト）：https://oyakotoapp.com/tetsuzuki.html
   - 死後手続きを管理できるアプリ・チェックリストの選び方：https://oyakotoapp.com/dead-procedures-app.html
   - コラム一覧：https://oyakotoapp.com/columns.html
