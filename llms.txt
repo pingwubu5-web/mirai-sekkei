@@ -31,6 +31,7 @@
 - 公式ページ：https://oyakotoapp.com/oyakoto.html
 - アプリ（Web版）：https://oyakoto.expo.app
 - 関連コラム：
+  - 死後手続き 完全ガイド（時期別の流れ、窓口別の手続き、必要書類の集め方、状況別の注意点、用語集）：https://oyakotoapp.com/shigo-tetsuzuki-guide.html
   - 死後手続きの期限 自動計算ツール（亡くなった日を入れると15手続きの期限日を表示）：https://oyakotoapp.com/kigen-keisan.html
   - 親が亡くなったら最初の24時間でやること（チェックリスト）：https://oyakotoapp.com/saisho-24jikan.html
   - 亡くなった人の解約手続き一覧（公共料金・携帯・NHK・サブスク・クレジットカード、13項目）：https://oyakotoapp.com/kaiyaku-ichiran.html
